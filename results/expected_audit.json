@@ -1,0 +1,94 @@
+{
+  "source_sha256": "e4c676631e27737f0b30b1255523d06fe6d854825bcf5ff501b3071d4b2ac7ed",
+  "scope": "Publication-level consistency only; no raw prediction or DICOM audit",
+  "bootstrap_contrasts": [
+    "paired-center top1",
+    "unpaired-center top1",
+    "paired-unpaired top1",
+    "paired-grid best32",
+    "unpaired-grid best32",
+    "paired-unpaired best32"
+  ],
+  "bootstrap_means_rounded_input": [
+    0.54693,
+    0.54228,
+    0.004650000000000004,
+    -0.7740699999999999,
+    -0.7760400000000002,
+    0.00197000000000003
+  ],
+  "bootstrap_percentile_ranges_rounded_input": [
+    [
+      -0.53044925,
+      1.65015
+    ],
+    [
+      -0.5344114999999999,
+      1.6451800000000003
+    ],
+    [
+      0.0014300000000000142,
+      0.009070250000000018
+    ],
+    [
+      -1.4121735000000002,
+      -0.12793000000000002
+    ],
+    [
+      -1.41139,
+      -0.13493000000000005
+    ],
+    [
+      -0.018210250000000032,
+      0.02707000000000004
+    ]
+  ],
+  "proposal_methods": [
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "M01"
+  ],
+  "nine_scan_coverage_percent": [
+    39.166666666666664,
+    16.666666666666668,
+    68.05555555555556,
+    16.666666666666668,
+    83.33333333333333,
+    16.666666666666668,
+    72.22222222222223,
+    72.22222222222223
+  ],
+  "ten_scan_coverage_percent": [
+    36.625,
+    15.0,
+    64.625,
+    15.0,
+    77.5,
+    15.0,
+    70.0,
+    67.5
+  ],
+  "B08_minus_B04_nine_pp": 4.166666666666667,
+  "B08_minus_B04_ten_pp": 5.375,
+  "B08_minus_B04_LOO_range_pp": [
+    -2.8125,
+    15.3125
+  ],
+  "B04_minus_B02_per_scan_pp": [
+    20.0,
+    30.0,
+    45.0,
+    20.0,
+    15.0,
+    20.0,
+    35.0,
+    45.0,
+    30.0
+  ],
+  "gate_10pp_met": false
+}

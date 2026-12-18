@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these software and numerical evidence resources, please cite this repository."
+title: "PACE-3D: Numerical Evidence and Reproducibility Resources for 3D Dental CBCT Localization"
+type: software
+authors:
+  - family-names: "Jahanian"
+    given-names: "Mojtaba"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Mojtaba-jahanian/PACE-3D"
+abstract: "Computational resources and numerical evidence for a methodological investigation of physical-space consistency, reference-conditioned localization, and finite-budget proposal allocation in 3D dental CBCT."
+keywords:
+  - Dental CBCT
+  - 3D Localization
+  - Physical-Space Consistency
+  - Medical Image Analysis
+  - Reproducibility
+  - Geometric Controls
+  - Proposal Allocation

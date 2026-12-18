@@ -1,0 +1,3452 @@
+[
+  {
+    "case_key": "S020",
+    "object_id": "R065",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.24183363133400995,
+        "size_axis_mae_mm": 3.2370506693548435,
+        "world_aabb_envelope_iou": 0.35013591662765403,
+        "assigned_cell_midpoint_center_error_mm": 0.22621681534442759,
+        "assigned_cell_max_center_error_bound_mm": 0.6654576502366241
+      },
+      {
+        "center_error_mm": 0.3357167638340211,
+        "size_axis_mae_mm": 1.6875177373712396,
+        "world_aabb_envelope_iou": 0.5492886370686503,
+        "assigned_cell_midpoint_center_error_mm": 0.29142325980796235,
+        "assigned_cell_max_center_error_bound_mm": 0.6636753599563707
+      }
+    ],
+    "cross_view_center_distance_mm": 0.21301300178150717
+  },
+  {
+    "case_key": "S020",
+    "object_id": "R065",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.23878543054832063,
+        "size_axis_mae_mm": 3.240683679417075,
+        "world_aabb_envelope_iou": 0.3499376269120102,
+        "assigned_cell_midpoint_center_error_mm": 0.22621681534442759,
+        "assigned_cell_max_center_error_bound_mm": 0.6654576502366241
+      },
+      {
+        "center_error_mm": 0.3321910168887045,
+        "size_axis_mae_mm": 1.6794723348031753,
+        "world_aabb_envelope_iou": 0.5509367557965184,
+        "assigned_cell_midpoint_center_error_mm": 0.29142325980796235,
+        "assigned_cell_max_center_error_bound_mm": 0.6636753599563707
+      }
+    ],
+    "cross_view_center_distance_mm": 0.21318733177300955
+  },
+  {
+    "case_key": "S026",
+    "object_id": "R063",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.24555803747568467,
+        "size_axis_mae_mm": 0.4693925596852497,
+        "world_aabb_envelope_iou": 0.8779725604515658,
+        "assigned_cell_midpoint_center_error_mm": 0.27219906886889333,
+        "assigned_cell_max_center_error_bound_mm": 0.685945647262583
+      },
+      {
+        "center_error_mm": 0.23128126311930636,
+        "size_axis_mae_mm": 1.0213551240040568,
+        "world_aabb_envelope_iou": 0.7081397746145832,
+        "assigned_cell_midpoint_center_error_mm": 0.2852610896648831,
+        "assigned_cell_max_center_error_bound_mm": 0.670542628085956
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2568624140360409
+  },
+  {
+    "case_key": "S026",
+    "object_id": "R063",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.25222835075956024,
+        "size_axis_mae_mm": 0.490803736178217,
+        "world_aabb_envelope_iou": 0.8745675315159989,
+        "assigned_cell_midpoint_center_error_mm": 0.27219906886889333,
+        "assigned_cell_max_center_error_bound_mm": 0.685945647262583
+      },
+      {
+        "center_error_mm": 0.2344293955312455,
+        "size_axis_mae_mm": 1.0542862679407363,
+        "world_aabb_envelope_iou": 0.7022731183228121,
+        "assigned_cell_midpoint_center_error_mm": 0.2852610896648831,
+        "assigned_cell_max_center_error_bound_mm": 0.670542628085956
+      }
+    ],
+    "cross_view_center_distance_mm": 0.25729683010780025
+  },
+  {
+    "case_key": "S038",
+    "object_id": "R015",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2581510658114654,
+        "size_axis_mae_mm": 3.3624238899067316,
+        "world_aabb_envelope_iou": 0.323059914483357,
+        "assigned_cell_midpoint_center_error_mm": 0.2179324131466915,
+        "assigned_cell_max_center_error_bound_mm": 0.6434795860733281
+      },
+      {
+        "center_error_mm": 0.1387849549451469,
+        "size_axis_mae_mm": 3.0589612934767367,
+        "world_aabb_envelope_iou": 0.32766273500106036,
+        "assigned_cell_midpoint_center_error_mm": 0.14359944787387866,
+        "assigned_cell_max_center_error_bound_mm": 0.5229425248753298
+      }
+    ],
+    "cross_view_center_distance_mm": 0.34103612328634886
+  },
+  {
+    "case_key": "S038",
+    "object_id": "R015",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.25809526802907934,
+        "size_axis_mae_mm": 3.3613025175024642,
+        "world_aabb_envelope_iou": 0.3223106529443377,
+        "assigned_cell_midpoint_center_error_mm": 0.2179324131466915,
+        "assigned_cell_max_center_error_bound_mm": 0.6434795860733281
+      },
+      {
+        "center_error_mm": 0.13609054788134467,
+        "size_axis_mae_mm": 3.068276313046228,
+        "world_aabb_envelope_iou": 0.3256268693742289,
+        "assigned_cell_midpoint_center_error_mm": 0.14359944787387866,
+        "assigned_cell_max_center_error_bound_mm": 0.5229425248753298
+      }
+    ],
+    "cross_view_center_distance_mm": 0.34129184878529967
+  },
+  {
+    "case_key": "S009",
+    "object_id": "R006",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3095943247700118,
+        "size_axis_mae_mm": 1.5470411278883258,
+        "world_aabb_envelope_iou": 0.5523106261823596,
+        "assigned_cell_midpoint_center_error_mm": 0.27467401512815226,
+        "assigned_cell_max_center_error_bound_mm": 0.6830239181651597
+      },
+      {
+        "center_error_mm": 0.14567398847842997,
+        "size_axis_mae_mm": 1.1025736433585345,
+        "world_aabb_envelope_iou": 0.6621451360755314,
+        "assigned_cell_midpoint_center_error_mm": 0.16062904600514483,
+        "assigned_cell_max_center_error_bound_mm": 0.5404498338646847
+      }
+    ],
+    "cross_view_center_distance_mm": 0.42275492605275294
+  },
+  {
+    "case_key": "S009",
+    "object_id": "R006",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.30552354314819585,
+        "size_axis_mae_mm": 1.533065747303958,
+        "world_aabb_envelope_iou": 0.5611900518174611,
+        "assigned_cell_midpoint_center_error_mm": 0.27467401512815226,
+        "assigned_cell_max_center_error_bound_mm": 0.6830239181651597
+      },
+      {
+        "center_error_mm": 0.15006939906783964,
+        "size_axis_mae_mm": 1.0103999855314783,
+        "world_aabb_envelope_iou": 0.6786323436616666,
+        "assigned_cell_midpoint_center_error_mm": 0.16062904600514483,
+        "assigned_cell_max_center_error_bound_mm": 0.5404498338646847
+      }
+    ],
+    "cross_view_center_distance_mm": 0.422310495015736
+  },
+  {
+    "case_key": "S016",
+    "object_id": "R028",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.17681763159425384,
+        "size_axis_mae_mm": 5.192891770558296,
+        "world_aabb_envelope_iou": 0.2261614429445493,
+        "assigned_cell_midpoint_center_error_mm": 0.1621598195027447,
+        "assigned_cell_max_center_error_bound_mm": 0.6039983692305159
+      },
+      {
+        "center_error_mm": 0.3106516626961885,
+        "size_axis_mae_mm": 2.982454295859238,
+        "world_aabb_envelope_iou": 0.3835592498530308,
+        "assigned_cell_midpoint_center_error_mm": 0.2632681910974788,
+        "assigned_cell_max_center_error_bound_mm": 0.6443433662149921
+      }
+    ],
+    "cross_view_center_distance_mm": 0.376826937725796
+  },
+  {
+    "case_key": "S016",
+    "object_id": "R028",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.17800181377205782,
+        "size_axis_mae_mm": 5.13358897650799,
+        "world_aabb_envelope_iou": 0.22900479503651047,
+        "assigned_cell_midpoint_center_error_mm": 0.1621598195027447,
+        "assigned_cell_max_center_error_bound_mm": 0.6039983692305159
+      },
+      {
+        "center_error_mm": 0.3044641931287863,
+        "size_axis_mae_mm": 2.947081596393156,
+        "world_aabb_envelope_iou": 0.38703510082806264,
+        "assigned_cell_midpoint_center_error_mm": 0.2632681910974788,
+        "assigned_cell_max_center_error_bound_mm": 0.6443433662149921
+      }
+    ],
+    "cross_view_center_distance_mm": 0.37771532234237964
+  },
+  {
+    "case_key": "S032",
+    "object_id": "R002",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.1722021269984384,
+        "size_axis_mae_mm": 2.845558977604871,
+        "world_aabb_envelope_iou": 0.3823101377334808,
+        "assigned_cell_midpoint_center_error_mm": 0.2113657770886028,
+        "assigned_cell_max_center_error_bound_mm": 0.6468946045243874
+      },
+      {
+        "center_error_mm": 0.3336156842186931,
+        "size_axis_mae_mm": 2.130797850487046,
+        "world_aabb_envelope_iou": 0.45945959986414964,
+        "assigned_cell_midpoint_center_error_mm": 0.3156702639048369,
+        "assigned_cell_max_center_error_bound_mm": 0.7103915564406785
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4492313600097692
+  },
+  {
+    "case_key": "S032",
+    "object_id": "R002",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.1762141561773935,
+        "size_axis_mae_mm": 2.828668414347248,
+        "world_aabb_envelope_iou": 0.3840125854787073,
+        "assigned_cell_midpoint_center_error_mm": 0.2113657770886028,
+        "assigned_cell_max_center_error_bound_mm": 0.6468946045243874
+      },
+      {
+        "center_error_mm": 0.3313534967084095,
+        "size_axis_mae_mm": 2.1102415027469608,
+        "world_aabb_envelope_iou": 0.4628088878145513,
+        "assigned_cell_midpoint_center_error_mm": 0.3156702639048369,
+        "assigned_cell_max_center_error_bound_mm": 0.7103915564406785
+      }
+    ],
+    "cross_view_center_distance_mm": 0.44971453199854333
+  },
+  {
+    "case_key": "S033",
+    "object_id": "R021",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3790556076666686,
+        "size_axis_mae_mm": 1.8618919861099206,
+        "world_aabb_envelope_iou": 0.5614497780066813,
+        "assigned_cell_midpoint_center_error_mm": 0.3693614793054137,
+        "assigned_cell_max_center_error_bound_mm": 0.8131172931561558
+      },
+      {
+        "center_error_mm": 0.2757901567263251,
+        "size_axis_mae_mm": 2.305477543154812,
+        "world_aabb_envelope_iou": 0.5278638946378117,
+        "assigned_cell_midpoint_center_error_mm": 0.3200838553487475,
+        "assigned_cell_max_center_error_bound_mm": 0.7140026609343009
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4648086361969488
+  },
+  {
+    "case_key": "S033",
+    "object_id": "R021",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.38382572427405864,
+        "size_axis_mae_mm": 1.8144103836904275,
+        "world_aabb_envelope_iou": 0.5692085533847938,
+        "assigned_cell_midpoint_center_error_mm": 0.3693614793054137,
+        "assigned_cell_max_center_error_bound_mm": 0.8131172931561558
+      },
+      {
+        "center_error_mm": 0.28003882121025064,
+        "size_axis_mae_mm": 2.282381019336656,
+        "world_aabb_envelope_iou": 0.5311215307920917,
+        "assigned_cell_midpoint_center_error_mm": 0.3200838553487475,
+        "assigned_cell_max_center_error_bound_mm": 0.7140026609343009
+      }
+    ],
+    "cross_view_center_distance_mm": 0.46454120964633866
+  },
+  {
+    "case_key": "S011",
+    "object_id": "R072",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.21767052097377962,
+        "size_axis_mae_mm": 2.7698800911978303,
+        "world_aabb_envelope_iou": 0.45111079477824495,
+        "assigned_cell_midpoint_center_error_mm": 0.25725634377057754,
+        "assigned_cell_max_center_error_bound_mm": 0.687011456219638
+      },
+      {
+        "center_error_mm": 0.3419362199135254,
+        "size_axis_mae_mm": 3.368572690815998,
+        "world_aabb_envelope_iou": 0.3372028279287152,
+        "assigned_cell_midpoint_center_error_mm": 0.3254645429887233,
+        "assigned_cell_max_center_error_bound_mm": 0.7207073533944864
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5084408021377094
+  },
+  {
+    "case_key": "S011",
+    "object_id": "R072",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.223084485145735,
+        "size_axis_mae_mm": 2.753687829889698,
+        "world_aabb_envelope_iou": 0.45217072584774165,
+        "assigned_cell_midpoint_center_error_mm": 0.25725634377057754,
+        "assigned_cell_max_center_error_bound_mm": 0.687011456219638
+      },
+      {
+        "center_error_mm": 0.34048755951203225,
+        "size_axis_mae_mm": 3.4033990786201227,
+        "world_aabb_envelope_iou": 0.3317917241517515,
+        "assigned_cell_midpoint_center_error_mm": 0.3254645429887233,
+        "assigned_cell_max_center_error_bound_mm": 0.7207073533944864
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5090668444256122
+  },
+  {
+    "case_key": "S042",
+    "object_id": "R060",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2557011069127329,
+        "size_axis_mae_mm": 2.1670444843670675,
+        "world_aabb_envelope_iou": 0.511550728445721,
+        "assigned_cell_midpoint_center_error_mm": 0.2623191659615635,
+        "assigned_cell_max_center_error_bound_mm": 0.6791351142377235
+      },
+      {
+        "center_error_mm": 0.20251890201175204,
+        "size_axis_mae_mm": 1.6893170954641594,
+        "world_aabb_envelope_iou": 0.5682123621614232,
+        "assigned_cell_midpoint_center_error_mm": 0.2094133601752758,
+        "assigned_cell_max_center_error_bound_mm": 0.605323144025572
+      }
+    ],
+    "cross_view_center_distance_mm": 0.45188066816155825
+  },
+  {
+    "case_key": "S042",
+    "object_id": "R060",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.25469488008935803,
+        "size_axis_mae_mm": 2.178548505032334,
+        "world_aabb_envelope_iou": 0.5102202860273074,
+        "assigned_cell_midpoint_center_error_mm": 0.2623191659615635,
+        "assigned_cell_max_center_error_bound_mm": 0.6791351142377235
+      },
+      {
+        "center_error_mm": 0.20454411009019308,
+        "size_axis_mae_mm": 1.7092191218045096,
+        "world_aabb_envelope_iou": 0.565246493275055,
+        "assigned_cell_midpoint_center_error_mm": 0.2094133601752758,
+        "assigned_cell_max_center_error_bound_mm": 0.605323144025572
+      }
+    ],
+    "cross_view_center_distance_mm": 0.45153979770303193
+  },
+  {
+    "case_key": "S045",
+    "object_id": "R045",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.31492855742883014,
+        "size_axis_mae_mm": 1.3929584251412184,
+        "world_aabb_envelope_iou": 0.734005290178407,
+        "assigned_cell_midpoint_center_error_mm": 0.3326219919587093,
+        "assigned_cell_max_center_error_bound_mm": 0.7671968805627095
+      },
+      {
+        "center_error_mm": 0.15041751121456876,
+        "size_axis_mae_mm": 2.3246657225141885,
+        "world_aabb_envelope_iou": 0.5216533791203783,
+        "assigned_cell_midpoint_center_error_mm": 0.1396179231650463,
+        "assigned_cell_max_center_error_bound_mm": 0.5286185462700117
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4123808255940099
+  },
+  {
+    "case_key": "S045",
+    "object_id": "R045",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.31575619929971005,
+        "size_axis_mae_mm": 1.3897085680177306,
+        "world_aabb_envelope_iou": 0.7343253687775543,
+        "assigned_cell_midpoint_center_error_mm": 0.3326219919587093,
+        "assigned_cell_max_center_error_bound_mm": 0.7671968805627095
+      },
+      {
+        "center_error_mm": 0.14644778569236222,
+        "size_axis_mae_mm": 2.379085492602251,
+        "world_aabb_envelope_iou": 0.5131772816094066,
+        "assigned_cell_midpoint_center_error_mm": 0.1396179231650463,
+        "assigned_cell_max_center_error_bound_mm": 0.5286185462700117
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4125795518997934
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R058",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.31669792416303316,
+        "size_axis_mae_mm": 4.723684975092889,
+        "world_aabb_envelope_iou": 0.1640197525296126,
+        "assigned_cell_midpoint_center_error_mm": 0.3558653972388472,
+        "assigned_cell_max_center_error_bound_mm": 0.7829623574249087
+      },
+      {
+        "center_error_mm": 0.2095773114289775,
+        "size_axis_mae_mm": 2.6549280619207956,
+        "world_aabb_envelope_iou": 0.3039234509210687,
+        "assigned_cell_midpoint_center_error_mm": 0.19560439835400834,
+        "assigned_cell_max_center_error_bound_mm": 0.5608779438834665
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4946506404907809
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R058",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.32206579767020643,
+        "size_axis_mae_mm": 4.704260112075237,
+        "world_aabb_envelope_iou": 0.16501560944618218,
+        "assigned_cell_midpoint_center_error_mm": 0.3558653972388472,
+        "assigned_cell_max_center_error_bound_mm": 0.7829623574249087
+      },
+      {
+        "center_error_mm": 0.20964872620617125,
+        "size_axis_mae_mm": 2.64338960366703,
+        "world_aabb_envelope_iou": 0.3059506115486403,
+        "assigned_cell_midpoint_center_error_mm": 0.19560439835400834,
+        "assigned_cell_max_center_error_bound_mm": 0.5608779438834665
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4951617849249948
+  },
+  {
+    "case_key": "S052",
+    "object_id": "R071",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.16498345536342235,
+        "size_axis_mae_mm": 5.486199137338722,
+        "world_aabb_envelope_iou": 0.09923045639646846,
+        "assigned_cell_midpoint_center_error_mm": 0.15460692254169991,
+        "assigned_cell_max_center_error_bound_mm": 0.402603629995612
+      },
+      {
+        "center_error_mm": 0.15430272814484616,
+        "size_axis_mae_mm": 5.997556240675546,
+        "world_aabb_envelope_iou": 0.07210003986750727,
+        "assigned_cell_midpoint_center_error_mm": 0.15633756785031977,
+        "assigned_cell_max_center_error_bound_mm": 0.3822101210884051
+      }
+    ],
+    "cross_view_center_distance_mm": 0.17788018315477894
+  },
+  {
+    "case_key": "S052",
+    "object_id": "R071",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.16155447314104315,
+        "size_axis_mae_mm": 5.507451930807091,
+        "world_aabb_envelope_iou": 0.09791840745160657,
+        "assigned_cell_midpoint_center_error_mm": 0.15460692254169991,
+        "assigned_cell_max_center_error_bound_mm": 0.402603629995612
+      },
+      {
+        "center_error_mm": 0.15231012357958668,
+        "size_axis_mae_mm": 6.013591456214137,
+        "world_aabb_envelope_iou": 0.07127355706718419,
+        "assigned_cell_midpoint_center_error_mm": 0.15633756785031977,
+        "assigned_cell_max_center_error_bound_mm": 0.3822101210884051
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1777393226153447
+  },
+  {
+    "case_key": "S029",
+    "object_id": "R008",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.240279050527282,
+        "size_axis_mae_mm": 3.083917313545149,
+        "world_aabb_envelope_iou": 0.3958594216517181,
+        "assigned_cell_midpoint_center_error_mm": 0.24848148848430895,
+        "assigned_cell_max_center_error_bound_mm": 0.648234605102864
+      },
+      {
+        "center_error_mm": 0.3963995218973212,
+        "size_axis_mae_mm": 1.9589745315914933,
+        "world_aabb_envelope_iou": 0.534812267484817,
+        "assigned_cell_midpoint_center_error_mm": 0.38870157714971426,
+        "assigned_cell_max_center_error_bound_mm": 0.7848104960049941
+      }
+    ],
+    "cross_view_center_distance_mm": 0.32847857398130664
+  },
+  {
+    "case_key": "S029",
+    "object_id": "R008",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.24230041444780798,
+        "size_axis_mae_mm": 3.0448689146343484,
+        "world_aabb_envelope_iou": 0.4000224702807044,
+        "assigned_cell_midpoint_center_error_mm": 0.24848148848430895,
+        "assigned_cell_max_center_error_bound_mm": 0.648234605102864
+      },
+      {
+        "center_error_mm": 0.4002571699288632,
+        "size_axis_mae_mm": 1.9230466171333516,
+        "world_aabb_envelope_iou": 0.5406009201540942,
+        "assigned_cell_midpoint_center_error_mm": 0.38870157714971426,
+        "assigned_cell_max_center_error_bound_mm": 0.7848104960049941
+      }
+    ],
+    "cross_view_center_distance_mm": 0.32818943214101676
+  },
+  {
+    "case_key": "S048",
+    "object_id": "R004",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.06376116495643515,
+        "size_axis_mae_mm": 1.5668565037705697,
+        "world_aabb_envelope_iou": 0.6636420046391671,
+        "assigned_cell_midpoint_center_error_mm": 0.09339091961299821,
+        "assigned_cell_max_center_error_bound_mm": 0.5347198572898522
+      },
+      {
+        "center_error_mm": 0.07982283027930266,
+        "size_axis_mae_mm": 1.3689039203254334,
+        "world_aabb_envelope_iou": 0.6819351947393917,
+        "assigned_cell_midpoint_center_error_mm": 0.06726205603760449,
+        "assigned_cell_max_center_error_bound_mm": 0.4547114818954899
+      }
+    ],
+    "cross_view_center_distance_mm": 0.05755608994096534
+  },
+  {
+    "case_key": "S048",
+    "object_id": "R004",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.06775274895020694,
+        "size_axis_mae_mm": 1.5416698320597526,
+        "world_aabb_envelope_iou": 0.6667904506013272,
+        "assigned_cell_midpoint_center_error_mm": 0.09339091961299821,
+        "assigned_cell_max_center_error_bound_mm": 0.5347198572898522
+      },
+      {
+        "center_error_mm": 0.08108595914693857,
+        "size_axis_mae_mm": 1.3343213621514336,
+        "world_aabb_envelope_iou": 0.6866441674102061,
+        "assigned_cell_midpoint_center_error_mm": 0.06726205603760449,
+        "assigned_cell_max_center_error_bound_mm": 0.4547114818954899
+      }
+    ],
+    "cross_view_center_distance_mm": 0.057850652668131865
+  },
+  {
+    "case_key": "S023",
+    "object_id": "R034",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3310885764073455,
+        "size_axis_mae_mm": 1.5121863884709132,
+        "world_aabb_envelope_iou": 0.6685145811353432,
+        "assigned_cell_midpoint_center_error_mm": 0.36518138041832404,
+        "assigned_cell_max_center_error_bound_mm": 0.810688420079753
+      },
+      {
+        "center_error_mm": 0.21802355363188916,
+        "size_axis_mae_mm": 1.1504673060808388,
+        "world_aabb_envelope_iou": 0.7290339193875702,
+        "assigned_cell_midpoint_center_error_mm": 0.21520550361657248,
+        "assigned_cell_max_center_error_bound_mm": 0.5692829565570617
+      }
+    ],
+    "cross_view_center_distance_mm": 0.482272531928825
+  },
+  {
+    "case_key": "S023",
+    "object_id": "R034",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.33281049372455457,
+        "size_axis_mae_mm": 1.474856776949223,
+        "world_aabb_envelope_iou": 0.6733878328961684,
+        "assigned_cell_midpoint_center_error_mm": 0.36518138041832404,
+        "assigned_cell_max_center_error_bound_mm": 0.810688420079753
+      },
+      {
+        "center_error_mm": 0.21893517456595404,
+        "size_axis_mae_mm": 1.1742533777683004,
+        "world_aabb_envelope_iou": 0.7243445828448957,
+        "assigned_cell_midpoint_center_error_mm": 0.21520550361657248,
+        "assigned_cell_max_center_error_bound_mm": 0.5692829565570617
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4825905485411146
+  },
+  {
+    "case_key": "S010",
+    "object_id": "R042",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2248686151479533,
+        "size_axis_mae_mm": 1.5503181389003169,
+        "world_aabb_envelope_iou": 0.6861827224318849,
+        "assigned_cell_midpoint_center_error_mm": 0.2278252270091141,
+        "assigned_cell_max_center_error_bound_mm": 0.6517272958678274
+      },
+      {
+        "center_error_mm": 0.27124926032790475,
+        "size_axis_mae_mm": 1.566252120129359,
+        "world_aabb_envelope_iou": 0.681928774592348,
+        "assigned_cell_midpoint_center_error_mm": 0.27059362798949166,
+        "assigned_cell_max_center_error_bound_mm": 0.6441548724689903
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2876421162975852
+  },
+  {
+    "case_key": "S010",
+    "object_id": "R042",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.22761509110279984,
+        "size_axis_mae_mm": 1.5185014926996245,
+        "world_aabb_envelope_iou": 0.6905768884613417,
+        "assigned_cell_midpoint_center_error_mm": 0.2278252270091141,
+        "assigned_cell_max_center_error_bound_mm": 0.6517272958678274
+      },
+      {
+        "center_error_mm": 0.27485192662359853,
+        "size_axis_mae_mm": 1.5315744420777708,
+        "world_aabb_envelope_iou": 0.686633032117731,
+        "assigned_cell_midpoint_center_error_mm": 0.27059362798949166,
+        "assigned_cell_max_center_error_bound_mm": 0.6441548724689903
+      }
+    ],
+    "cross_view_center_distance_mm": 0.28755221859520513
+  },
+  {
+    "case_key": "S037",
+    "object_id": "R067",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2923229709217817,
+        "size_axis_mae_mm": 5.598770681651968,
+        "world_aabb_envelope_iou": 0.26859785990103124,
+        "assigned_cell_midpoint_center_error_mm": 0.28529075774125917,
+        "assigned_cell_max_center_error_bound_mm": 0.717360092889728
+      },
+      {
+        "center_error_mm": 0.2350722576663428,
+        "size_axis_mae_mm": 5.314233137616657,
+        "world_aabb_envelope_iou": 0.29781544555536393,
+        "assigned_cell_midpoint_center_error_mm": 0.2683239880945534,
+        "assigned_cell_max_center_error_bound_mm": 0.6428893001298146
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2645355855534893
+  },
+  {
+    "case_key": "S037",
+    "object_id": "R067",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2911986070372563,
+        "size_axis_mae_mm": 5.553893157005526,
+        "world_aabb_envelope_iou": 0.27103665858618775,
+        "assigned_cell_midpoint_center_error_mm": 0.28529075774125917,
+        "assigned_cell_max_center_error_bound_mm": 0.717360092889728
+      },
+      {
+        "center_error_mm": 0.23969242126740387,
+        "size_axis_mae_mm": 5.285556241344172,
+        "world_aabb_envelope_iou": 0.3000167042919054,
+        "assigned_cell_midpoint_center_error_mm": 0.2683239880945534,
+        "assigned_cell_max_center_error_bound_mm": 0.6428893001298146
+      }
+    ],
+    "cross_view_center_distance_mm": 0.26419708461844454
+  },
+  {
+    "case_key": "S043",
+    "object_id": "R005",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3761939295718642,
+        "size_axis_mae_mm": 2.794749049792204,
+        "world_aabb_envelope_iou": 0.47492680569321744,
+        "assigned_cell_midpoint_center_error_mm": 0.338466507916826,
+        "assigned_cell_max_center_error_bound_mm": 0.7752988504733244
+      },
+      {
+        "center_error_mm": 0.17903314357233807,
+        "size_axis_mae_mm": 2.6388599254038696,
+        "world_aabb_envelope_iou": 0.4739196598339072,
+        "assigned_cell_midpoint_center_error_mm": 0.18949381335443424,
+        "assigned_cell_max_center_error_bound_mm": 0.5819432731922459
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4068437669196021
+  },
+  {
+    "case_key": "S043",
+    "object_id": "R005",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3704327254148877,
+        "size_axis_mae_mm": 2.806477028697593,
+        "world_aabb_envelope_iou": 0.4723071956322429,
+        "assigned_cell_midpoint_center_error_mm": 0.338466507916826,
+        "assigned_cell_max_center_error_bound_mm": 0.7752988504733244
+      },
+      {
+        "center_error_mm": 0.17614027914845218,
+        "size_axis_mae_mm": 2.65121682444815,
+        "world_aabb_envelope_iou": 0.46862615086549475,
+        "assigned_cell_midpoint_center_error_mm": 0.18949381335443424,
+        "assigned_cell_max_center_error_bound_mm": 0.5819432731922459
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4063363561125847
+  },
+  {
+    "case_key": "S049",
+    "object_id": "R068",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.26086086822913107,
+        "size_axis_mae_mm": 4.165930351451689,
+        "world_aabb_envelope_iou": 0.30879597555385974,
+        "assigned_cell_midpoint_center_error_mm": 0.24602304275804857,
+        "assigned_cell_max_center_error_bound_mm": 0.6922900536950544
+      },
+      {
+        "center_error_mm": 0.32200932654597897,
+        "size_axis_mae_mm": 5.538352389303729,
+        "world_aabb_envelope_iou": 0.17574439065375427,
+        "assigned_cell_midpoint_center_error_mm": 0.299718318554172,
+        "assigned_cell_max_center_error_bound_mm": 0.6907794176595381
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3254863434052227
+  },
+  {
+    "case_key": "S049",
+    "object_id": "R068",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2554844223583154,
+        "size_axis_mae_mm": 4.225809421195565,
+        "world_aabb_envelope_iou": 0.3025103567743205,
+        "assigned_cell_midpoint_center_error_mm": 0.24602304275804857,
+        "assigned_cell_max_center_error_bound_mm": 0.6922900536950544
+      },
+      {
+        "center_error_mm": 0.3174921040990368,
+        "size_axis_mae_mm": 5.602555997689969,
+        "world_aabb_envelope_iou": 0.1711909390004672,
+        "assigned_cell_midpoint_center_error_mm": 0.299718318554172,
+        "assigned_cell_max_center_error_bound_mm": 0.6907794176595381
+      }
+    ],
+    "cross_view_center_distance_mm": 0.32585747277319804
+  },
+  {
+    "case_key": "S053",
+    "object_id": "R027",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.17486771168036253,
+        "size_axis_mae_mm": 4.7626572190415475,
+        "world_aabb_envelope_iou": 0.09941006278786839,
+        "assigned_cell_midpoint_center_error_mm": 0.19072914448176093,
+        "assigned_cell_max_center_error_bound_mm": 0.43542298284455105
+      },
+      {
+        "center_error_mm": 0.11940437627286954,
+        "size_axis_mae_mm": 5.25430481237261,
+        "world_aabb_envelope_iou": 0.06795575859819984,
+        "assigned_cell_midpoint_center_error_mm": 0.12489016567024133,
+        "assigned_cell_max_center_error_bound_mm": 0.3444050138681398
+      }
+    ],
+    "cross_view_center_distance_mm": 0.22197267248993918
+  },
+  {
+    "case_key": "S053",
+    "object_id": "R027",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.1752887244294316,
+        "size_axis_mae_mm": 4.7736579977601705,
+        "world_aabb_envelope_iou": 0.0984950016678234,
+        "assigned_cell_midpoint_center_error_mm": 0.19072914448176093,
+        "assigned_cell_max_center_error_bound_mm": 0.43542298284455105
+      },
+      {
+        "center_error_mm": 0.12169406868094478,
+        "size_axis_mae_mm": 5.265270125079172,
+        "world_aabb_envelope_iou": 0.06731660422683473,
+        "assigned_cell_midpoint_center_error_mm": 0.12489016567024133,
+        "assigned_cell_max_center_error_bound_mm": 0.3444050138681398
+      }
+    ],
+    "cross_view_center_distance_mm": 0.22199963894961056
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R040",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3327813081426823,
+        "size_axis_mae_mm": 2.1224642262182023,
+        "world_aabb_envelope_iou": 0.42250713595646017,
+        "assigned_cell_midpoint_center_error_mm": 0.3228513132911644,
+        "assigned_cell_max_center_error_bound_mm": 0.7494924563701542
+      },
+      {
+        "center_error_mm": 0.3141340602439066,
+        "size_axis_mae_mm": 1.6341005806625732,
+        "world_aabb_envelope_iou": 0.4839402854804336,
+        "assigned_cell_midpoint_center_error_mm": 0.2946580858787434,
+        "assigned_cell_max_center_error_bound_mm": 0.6770565415499645
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3860878422971207
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R040",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3303873395160804,
+        "size_axis_mae_mm": 2.112057376528259,
+        "world_aabb_envelope_iou": 0.42362535034567617,
+        "assigned_cell_midpoint_center_error_mm": 0.3228513132911644,
+        "assigned_cell_max_center_error_bound_mm": 0.7494924563701542
+      },
+      {
+        "center_error_mm": 0.3097964938409394,
+        "size_axis_mae_mm": 1.6255151104443,
+        "world_aabb_envelope_iou": 0.4866512596714926,
+        "assigned_cell_midpoint_center_error_mm": 0.2946580858787434,
+        "assigned_cell_max_center_error_bound_mm": 0.6770565415499645
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3860726533562274
+  },
+  {
+    "case_key": "S024",
+    "object_id": "R055",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.35481028903192074,
+        "size_axis_mae_mm": 2.526265895557454,
+        "world_aabb_envelope_iou": 0.5185277054487373,
+        "assigned_cell_midpoint_center_error_mm": 0.3516135117937005,
+        "assigned_cell_max_center_error_bound_mm": 0.7942098788111175
+      },
+      {
+        "center_error_mm": 0.2825791247976739,
+        "size_axis_mae_mm": 1.5671339097949764,
+        "world_aabb_envelope_iou": 0.618234016942793,
+        "assigned_cell_midpoint_center_error_mm": 0.30233063722093084,
+        "assigned_cell_max_center_error_bound_mm": 0.6978084738520324
+      }
+    ],
+    "cross_view_center_distance_mm": 0.29964054908207616
+  },
+  {
+    "case_key": "S024",
+    "object_id": "R055",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.35639716491842743,
+        "size_axis_mae_mm": 2.505041770910304,
+        "world_aabb_envelope_iou": 0.5211093331274094,
+        "assigned_cell_midpoint_center_error_mm": 0.3516135117937005,
+        "assigned_cell_max_center_error_bound_mm": 0.7942098788111175
+      },
+      {
+        "center_error_mm": 0.28508092303090754,
+        "size_axis_mae_mm": 1.5345811208080269,
+        "world_aabb_envelope_iou": 0.6194995458350586,
+        "assigned_cell_midpoint_center_error_mm": 0.30233063722093084,
+        "assigned_cell_max_center_error_bound_mm": 0.6978084738520324
+      }
+    ],
+    "cross_view_center_distance_mm": 0.29949285802960746
+  },
+  {
+    "case_key": "S028",
+    "object_id": "R070",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.08880719146701076,
+        "size_axis_mae_mm": 6.2424345326827675,
+        "world_aabb_envelope_iou": 0.1539568400890002,
+        "assigned_cell_midpoint_center_error_mm": 0.058242333170274184,
+        "assigned_cell_max_center_error_bound_mm": 0.48726848839473125
+      },
+      {
+        "center_error_mm": 0.21507641617126394,
+        "size_axis_mae_mm": 5.586404890519243,
+        "world_aabb_envelope_iou": 0.1591511673943166,
+        "assigned_cell_midpoint_center_error_mm": 0.22798011340333454,
+        "assigned_cell_max_center_error_bound_mm": 0.602302135167159
+      }
+    ],
+    "cross_view_center_distance_mm": 0.23536702999647552
+  },
+  {
+    "case_key": "S028",
+    "object_id": "R070",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.08500900311532833,
+        "size_axis_mae_mm": 6.248035174860681,
+        "world_aabb_envelope_iou": 0.15350725990088737,
+        "assigned_cell_midpoint_center_error_mm": 0.058242333170274184,
+        "assigned_cell_max_center_error_bound_mm": 0.48726848839473125
+      },
+      {
+        "center_error_mm": 0.2193234358495926,
+        "size_axis_mae_mm": 5.597218615031736,
+        "world_aabb_envelope_iou": 0.15862154719880228,
+        "assigned_cell_midpoint_center_error_mm": 0.22798011340333454,
+        "assigned_cell_max_center_error_bound_mm": 0.602302135167159
+      }
+    ],
+    "cross_view_center_distance_mm": 0.23484889034914877
+  },
+  {
+    "case_key": "S017",
+    "object_id": "R064",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.34555862569892165,
+        "size_axis_mae_mm": 2.1971719554617564,
+        "world_aabb_envelope_iou": 0.5297576626489653,
+        "assigned_cell_midpoint_center_error_mm": 0.30654752672180124,
+        "assigned_cell_max_center_error_bound_mm": 0.7535992424631476
+      },
+      {
+        "center_error_mm": 0.26054520018700483,
+        "size_axis_mae_mm": 1.5596682513543396,
+        "world_aabb_envelope_iou": 0.5897852111185871,
+        "assigned_cell_midpoint_center_error_mm": 0.2382536273763903,
+        "assigned_cell_max_center_error_bound_mm": 0.6283934536847144
+      }
+    ],
+    "cross_view_center_distance_mm": 0.26635051475002164
+  },
+  {
+    "case_key": "S017",
+    "object_id": "R064",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.34326129125502014,
+        "size_axis_mae_mm": 2.181138312991863,
+        "world_aabb_envelope_iou": 0.5315253533631217,
+        "assigned_cell_midpoint_center_error_mm": 0.30654752672180124,
+        "assigned_cell_max_center_error_bound_mm": 0.7535992424631476
+      },
+      {
+        "center_error_mm": 0.2632325536104746,
+        "size_axis_mae_mm": 1.5378027181216385,
+        "world_aabb_envelope_iou": 0.5889460428330768,
+        "assigned_cell_midpoint_center_error_mm": 0.2382536273763903,
+        "assigned_cell_max_center_error_bound_mm": 0.6283934536847144
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2656101074303611
+  },
+  {
+    "case_key": "S055",
+    "object_id": "R069",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.15860860935470833,
+        "size_axis_mae_mm": 1.5850447477009322,
+        "world_aabb_envelope_iou": 0.5118315233852565,
+        "assigned_cell_midpoint_center_error_mm": 0.1711204541876953,
+        "assigned_cell_max_center_error_bound_mm": 0.4138448783386855
+      },
+      {
+        "center_error_mm": 0.1625839368488953,
+        "size_axis_mae_mm": 2.693273902888919,
+        "world_aabb_envelope_iou": 0.2844722215301436,
+        "assigned_cell_midpoint_center_error_mm": 0.1601139719152856,
+        "assigned_cell_max_center_error_bound_mm": 0.38242783064067226
+      }
+    ],
+    "cross_view_center_distance_mm": 0.28853019292163706
+  },
+  {
+    "case_key": "S055",
+    "object_id": "R069",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.16056962238062242,
+        "size_axis_mae_mm": 1.5658588774406137,
+        "world_aabb_envelope_iou": 0.5133069327813363,
+        "assigned_cell_midpoint_center_error_mm": 0.1711204541876953,
+        "assigned_cell_max_center_error_bound_mm": 0.4138448783386855
+      },
+      {
+        "center_error_mm": 0.16115400063181773,
+        "size_axis_mae_mm": 2.7075083612679385,
+        "world_aabb_envelope_iou": 0.2821873858708805,
+        "assigned_cell_midpoint_center_error_mm": 0.1601139719152856,
+        "assigned_cell_max_center_error_bound_mm": 0.38242783064067226
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2888020489947359
+  },
+  {
+    "case_key": "S019",
+    "object_id": "R019",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.27190050529270454,
+        "size_axis_mae_mm": 1.924148339893521,
+        "world_aabb_envelope_iou": 0.5931292942239831,
+        "assigned_cell_midpoint_center_error_mm": 0.27268633274704535,
+        "assigned_cell_max_center_error_bound_mm": 0.7084444400947001
+      },
+      {
+        "center_error_mm": 0.1605301070500425,
+        "size_axis_mae_mm": 2.015774999049836,
+        "world_aabb_envelope_iou": 0.5674187014332126,
+        "assigned_cell_midpoint_center_error_mm": 0.1500593166502795,
+        "assigned_cell_max_center_error_bound_mm": 0.5299249179092838
+      }
+    ],
+    "cross_view_center_distance_mm": 0.326146370880805
+  },
+  {
+    "case_key": "S019",
+    "object_id": "R019",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2676751039212285,
+        "size_axis_mae_mm": 1.917293207145874,
+        "world_aabb_envelope_iou": 0.5937427652974547,
+        "assigned_cell_midpoint_center_error_mm": 0.27268633274704535,
+        "assigned_cell_max_center_error_bound_mm": 0.7084444400947001
+      },
+      {
+        "center_error_mm": 0.1587874066920821,
+        "size_axis_mae_mm": 2.003314472788165,
+        "world_aabb_envelope_iou": 0.5679805949290611,
+        "assigned_cell_midpoint_center_error_mm": 0.1500593166502795,
+        "assigned_cell_max_center_error_bound_mm": 0.5299249179092838
+      }
+    ],
+    "cross_view_center_distance_mm": 0.32606754276473
+  },
+  {
+    "case_key": "S040",
+    "object_id": "R033",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.23709308510046795,
+        "size_axis_mae_mm": 1.1160148201707802,
+        "world_aabb_envelope_iou": 0.6307250206516379,
+        "assigned_cell_midpoint_center_error_mm": 0.20833556636231293,
+        "assigned_cell_max_center_error_bound_mm": 0.6496295478889744
+      },
+      {
+        "center_error_mm": 0.2857032108393444,
+        "size_axis_mae_mm": 1.390691999275057,
+        "world_aabb_envelope_iou": 0.585439288719784,
+        "assigned_cell_midpoint_center_error_mm": 0.26081656834870903,
+        "assigned_cell_max_center_error_bound_mm": 0.6555926182668483
+      }
+    ],
+    "cross_view_center_distance_mm": 0.10498926827816842
+  },
+  {
+    "case_key": "S040",
+    "object_id": "R033",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.23391538660604563,
+        "size_axis_mae_mm": 1.1502359052587943,
+        "world_aabb_envelope_iou": 0.6214551309191633,
+        "assigned_cell_midpoint_center_error_mm": 0.20833556636231293,
+        "assigned_cell_max_center_error_bound_mm": 0.6496295478889744
+      },
+      {
+        "center_error_mm": 0.28448968714450945,
+        "size_axis_mae_mm": 1.4145748597642909,
+        "world_aabb_envelope_iou": 0.5799364161133105,
+        "assigned_cell_midpoint_center_error_mm": 0.26081656834870903,
+        "assigned_cell_max_center_error_bound_mm": 0.6555926182668483
+      }
+    ],
+    "cross_view_center_distance_mm": 0.10469847667364655
+  },
+  {
+    "case_key": "S056",
+    "object_id": "R047",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2899196737445485,
+        "size_axis_mae_mm": 1.9667106714331795,
+        "world_aabb_envelope_iou": 0.56619137811011,
+        "assigned_cell_midpoint_center_error_mm": 0.3294435017738219,
+        "assigned_cell_max_center_error_bound_mm": 0.8228305929939287
+      },
+      {
+        "center_error_mm": 0.33923787245298337,
+        "size_axis_mae_mm": 2.317430538829972,
+        "world_aabb_envelope_iou": 0.5177357526433168,
+        "assigned_cell_midpoint_center_error_mm": 0.32600830614031456,
+        "assigned_cell_max_center_error_bound_mm": 0.7783749265535909
+      }
+    ],
+    "cross_view_center_distance_mm": 0.43252076236307774
+  },
+  {
+    "case_key": "S056",
+    "object_id": "R047",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2939878752648689,
+        "size_axis_mae_mm": 1.9596901730745973,
+        "world_aabb_envelope_iou": 0.5666797379184918,
+        "assigned_cell_midpoint_center_error_mm": 0.3294435017738219,
+        "assigned_cell_max_center_error_bound_mm": 0.8228305929939287
+      },
+      {
+        "center_error_mm": 0.3331999439464593,
+        "size_axis_mae_mm": 2.2819360304903706,
+        "world_aabb_envelope_iou": 0.5220941791330215,
+        "assigned_cell_midpoint_center_error_mm": 0.32600830614031456,
+        "assigned_cell_max_center_error_bound_mm": 0.7783749265535909
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4330919758224014
+  },
+  {
+    "case_key": "S003",
+    "object_id": "R010",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.19983853986106595,
+        "size_axis_mae_mm": 0.8355164897630694,
+        "world_aabb_envelope_iou": 0.7830588287592688,
+        "assigned_cell_midpoint_center_error_mm": 0.2027338427413582,
+        "assigned_cell_max_center_error_bound_mm": 0.6347517807395242
+      },
+      {
+        "center_error_mm": 0.3795895664359815,
+        "size_axis_mae_mm": 1.5139679339294163,
+        "world_aabb_envelope_iou": 0.6151295881591976,
+        "assigned_cell_midpoint_center_error_mm": 0.33552935269603307,
+        "assigned_cell_max_center_error_bound_mm": 0.7193768992149295
+      }
+    ],
+    "cross_view_center_distance_mm": 0.28977485106812767
+  },
+  {
+    "case_key": "S003",
+    "object_id": "R010",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.20092696793181364,
+        "size_axis_mae_mm": 0.7868587579571379,
+        "world_aabb_envelope_iou": 0.7949113351748921,
+        "assigned_cell_midpoint_center_error_mm": 0.2027338427413582,
+        "assigned_cell_max_center_error_bound_mm": 0.6347517807395242
+      },
+      {
+        "center_error_mm": 0.37632273546885864,
+        "size_axis_mae_mm": 1.4726074134135956,
+        "world_aabb_envelope_iou": 0.623579920968479,
+        "assigned_cell_midpoint_center_error_mm": 0.33552935269603307,
+        "assigned_cell_max_center_error_bound_mm": 0.7193768992149295
+      }
+    ],
+    "cross_view_center_distance_mm": 0.29076666860429073
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R003",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.11576334374605177,
+        "size_axis_mae_mm": 2.491608376661916,
+        "world_aabb_envelope_iou": 0.367226587297068,
+        "assigned_cell_midpoint_center_error_mm": 0.14200993328147166,
+        "assigned_cell_max_center_error_bound_mm": 0.5560251701814208
+      },
+      {
+        "center_error_mm": 0.16194306224134636,
+        "size_axis_mae_mm": 2.6934130964412386,
+        "world_aabb_envelope_iou": 0.3173716212407717,
+        "assigned_cell_midpoint_center_error_mm": 0.15355328772711127,
+        "assigned_cell_max_center_error_bound_mm": 0.5348093357383088
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1623845244383882
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R003",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.11677615707625537,
+        "size_axis_mae_mm": 2.5028994950820493,
+        "world_aabb_envelope_iou": 0.36189640442318516,
+        "assigned_cell_midpoint_center_error_mm": 0.14200993328147166,
+        "assigned_cell_max_center_error_bound_mm": 0.5560251701814208
+      },
+      {
+        "center_error_mm": 0.15874406377036102,
+        "size_axis_mae_mm": 2.6946456349498997,
+        "world_aabb_envelope_iou": 0.3123341147533314,
+        "assigned_cell_midpoint_center_error_mm": 0.15355328772711127,
+        "assigned_cell_max_center_error_bound_mm": 0.5348093357383088
+      }
+    ],
+    "cross_view_center_distance_mm": 0.16231888574959039
+  },
+  {
+    "case_key": "S014",
+    "object_id": "R038",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.11321911614929962,
+        "size_axis_mae_mm": 1.083362569484211,
+        "world_aabb_envelope_iou": 0.7473765823962414,
+        "assigned_cell_midpoint_center_error_mm": 0.10992637929421238,
+        "assigned_cell_max_center_error_bound_mm": 0.536871023555633
+      },
+      {
+        "center_error_mm": 0.2894281839405126,
+        "size_axis_mae_mm": 1.5274013036869982,
+        "world_aabb_envelope_iou": 0.6259499143802095,
+        "assigned_cell_midpoint_center_error_mm": 0.2826064035401473,
+        "assigned_cell_max_center_error_bound_mm": 0.6457996470885687
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3581714564736082
+  },
+  {
+    "case_key": "S014",
+    "object_id": "R038",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.10865731694990331,
+        "size_axis_mae_mm": 1.0726846995731316,
+        "world_aabb_envelope_iou": 0.7485609656424307,
+        "assigned_cell_midpoint_center_error_mm": 0.10992637929421238,
+        "assigned_cell_max_center_error_bound_mm": 0.536871023555633
+      },
+      {
+        "center_error_mm": 0.2879895893005133,
+        "size_axis_mae_mm": 1.560710510781732,
+        "world_aabb_envelope_iou": 0.619439927701687,
+        "assigned_cell_midpoint_center_error_mm": 0.2826064035401473,
+        "assigned_cell_max_center_error_bound_mm": 0.6457996470885687
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3582236208530832
+  },
+  {
+    "case_key": "S047",
+    "object_id": "R024",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.32448224113936935,
+        "size_axis_mae_mm": 2.0038582568053025,
+        "world_aabb_envelope_iou": 0.5761321037558086,
+        "assigned_cell_midpoint_center_error_mm": 0.3073963345325371,
+        "assigned_cell_max_center_error_bound_mm": 0.7293932889511577
+      },
+      {
+        "center_error_mm": 0.12643907938402926,
+        "size_axis_mae_mm": 2.8047035277129884,
+        "world_aabb_envelope_iou": 0.38472621225957354,
+        "assigned_cell_midpoint_center_error_mm": 0.13414823897749897,
+        "assigned_cell_max_center_error_bound_mm": 0.530110734358137
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4500014223463861
+  },
+  {
+    "case_key": "S047",
+    "object_id": "R024",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.32460843028413855,
+        "size_axis_mae_mm": 2.0041205978156467,
+        "world_aabb_envelope_iou": 0.5730099607021324,
+        "assigned_cell_midpoint_center_error_mm": 0.3073963345325371,
+        "assigned_cell_max_center_error_bound_mm": 0.7293932889511577
+      },
+      {
+        "center_error_mm": 0.12707483325502206,
+        "size_axis_mae_mm": 2.8683607373541804,
+        "world_aabb_envelope_iou": 0.3755520474463164,
+        "assigned_cell_midpoint_center_error_mm": 0.13414823897749897,
+        "assigned_cell_max_center_error_bound_mm": 0.530110734358137
+      }
+    ],
+    "cross_view_center_distance_mm": 0.44981434096977707
+  },
+  {
+    "case_key": "S021",
+    "object_id": "R046",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2271518331851546,
+        "size_axis_mae_mm": 0.9215421398737771,
+        "world_aabb_envelope_iou": 0.7479703181257243,
+        "assigned_cell_midpoint_center_error_mm": 0.2066312289885307,
+        "assigned_cell_max_center_error_bound_mm": 0.649298494212354
+      },
+      {
+        "center_error_mm": 0.1734265997991155,
+        "size_axis_mae_mm": 0.35063064236151265,
+        "world_aabb_envelope_iou": 0.8799010207325374,
+        "assigned_cell_midpoint_center_error_mm": 0.15784497637893127,
+        "assigned_cell_max_center_error_bound_mm": 0.5498927877816228
+      }
+    ],
+    "cross_view_center_distance_mm": 0.054787745389046696
+  },
+  {
+    "case_key": "S021",
+    "object_id": "R046",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.22150134780867645,
+        "size_axis_mae_mm": 0.918906208297809,
+        "world_aabb_envelope_iou": 0.74878840833538,
+        "assigned_cell_midpoint_center_error_mm": 0.2066312289885307,
+        "assigned_cell_max_center_error_bound_mm": 0.649298494212354
+      },
+      {
+        "center_error_mm": 0.16837880536613595,
+        "size_axis_mae_mm": 0.32979754708974124,
+        "world_aabb_envelope_iou": 0.885177983236442,
+        "assigned_cell_midpoint_center_error_mm": 0.15784497637893127,
+        "assigned_cell_max_center_error_bound_mm": 0.5498927877816228
+      }
+    ],
+    "cross_view_center_distance_mm": 0.0542425278839974
+  },
+  {
+    "case_key": "S046",
+    "object_id": "R059",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.32321702299911004,
+        "size_axis_mae_mm": 1.7366666979408076,
+        "world_aabb_envelope_iou": 0.6189218780004726,
+        "assigned_cell_midpoint_center_error_mm": 0.3643991450095743,
+        "assigned_cell_max_center_error_bound_mm": 0.8033642420389296
+      },
+      {
+        "center_error_mm": 0.22487374362302226,
+        "size_axis_mae_mm": 2.1526893812283077,
+        "world_aabb_envelope_iou": 0.5354762111570156,
+        "assigned_cell_midpoint_center_error_mm": 0.25139686460277927,
+        "assigned_cell_max_center_error_bound_mm": 0.6356907038270719
+      }
+    ],
+    "cross_view_center_distance_mm": 0.12096277964725319
+  },
+  {
+    "case_key": "S046",
+    "object_id": "R059",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3254328568038643,
+        "size_axis_mae_mm": 1.7557990791666036,
+        "world_aabb_envelope_iou": 0.616988463102766,
+        "assigned_cell_midpoint_center_error_mm": 0.3643991450095743,
+        "assigned_cell_max_center_error_bound_mm": 0.8033642420389296
+      },
+      {
+        "center_error_mm": 0.2251293512538388,
+        "size_axis_mae_mm": 2.207030137919937,
+        "world_aabb_envelope_iou": 0.525321648150386,
+        "assigned_cell_midpoint_center_error_mm": 0.25139686460277927,
+        "assigned_cell_max_center_error_bound_mm": 0.6356907038270719
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1215335270705607
+  },
+  {
+    "case_key": "S035",
+    "object_id": "R057",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.35801257589169455,
+        "size_axis_mae_mm": 1.0949283895558046,
+        "world_aabb_envelope_iou": 0.684191762070431,
+        "assigned_cell_midpoint_center_error_mm": 0.3574362877799243,
+        "assigned_cell_max_center_error_bound_mm": 0.8017753458447562
+      },
+      {
+        "center_error_mm": 0.1474871382588133,
+        "size_axis_mae_mm": 0.8026986478882376,
+        "world_aabb_envelope_iou": 0.7675763374597397,
+        "assigned_cell_midpoint_center_error_mm": 0.13574001703314634,
+        "assigned_cell_max_center_error_bound_mm": 0.512419901899804
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4846400027513781
+  },
+  {
+    "case_key": "S035",
+    "object_id": "R057",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3631355335815325,
+        "size_axis_mae_mm": 1.024970614115773,
+        "world_aabb_envelope_iou": 0.6872587826166615,
+        "assigned_cell_midpoint_center_error_mm": 0.3574362877799243,
+        "assigned_cell_max_center_error_bound_mm": 0.8017753458447562
+      },
+      {
+        "center_error_mm": 0.1430630297267038,
+        "size_axis_mae_mm": 0.8390110993189204,
+        "world_aabb_envelope_iou": 0.7723053694991422,
+        "assigned_cell_midpoint_center_error_mm": 0.13574001703314634,
+        "assigned_cell_max_center_error_bound_mm": 0.512419901899804
+      }
+    ],
+    "cross_view_center_distance_mm": 0.48512047163947125
+  },
+  {
+    "case_key": "S030",
+    "object_id": "R029",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.1266328576304966,
+        "size_axis_mae_mm": 0.6452458656922367,
+        "world_aabb_envelope_iou": 0.8405888737964037,
+        "assigned_cell_midpoint_center_error_mm": 0.14039228705069987,
+        "assigned_cell_max_center_error_bound_mm": 0.5682773729274201
+      },
+      {
+        "center_error_mm": 0.28969133875007613,
+        "size_axis_mae_mm": 1.9733259941266577,
+        "world_aabb_envelope_iou": 0.5405204248562963,
+        "assigned_cell_midpoint_center_error_mm": 0.2670694182150519,
+        "assigned_cell_max_center_error_bound_mm": 0.6623532240745728
+      }
+    ],
+    "cross_view_center_distance_mm": 0.30253409072549436
+  },
+  {
+    "case_key": "S030",
+    "object_id": "R029",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.13259178215074127,
+        "size_axis_mae_mm": 0.5966664238518372,
+        "world_aabb_envelope_iou": 0.851078594441159,
+        "assigned_cell_midpoint_center_error_mm": 0.14039228705069987,
+        "assigned_cell_max_center_error_bound_mm": 0.5682773729274201
+      },
+      {
+        "center_error_mm": 0.2884505959814236,
+        "size_axis_mae_mm": 1.9542486722247228,
+        "world_aabb_envelope_iou": 0.5442837141420394,
+        "assigned_cell_midpoint_center_error_mm": 0.2670694182150519,
+        "assigned_cell_max_center_error_bound_mm": 0.6623532240745728
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3031002496902276
+  },
+  {
+    "case_key": "S005",
+    "object_id": "R048",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.21814930027525392,
+        "size_axis_mae_mm": 1.619950668516189,
+        "world_aabb_envelope_iou": 0.5295009377631308,
+        "assigned_cell_midpoint_center_error_mm": 0.24271253483976407,
+        "assigned_cell_max_center_error_bound_mm": 0.615443448138818
+      },
+      {
+        "center_error_mm": 0.21293631411080965,
+        "size_axis_mae_mm": 1.3409722012952388,
+        "world_aabb_envelope_iou": 0.5417555420720312,
+        "assigned_cell_midpoint_center_error_mm": 0.20130045441759173,
+        "assigned_cell_max_center_error_bound_mm": 0.5692995561155558
+      }
+    ],
+    "cross_view_center_distance_mm": 0.33712595862373845
+  },
+  {
+    "case_key": "S005",
+    "object_id": "R048",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.21973451839427746,
+        "size_axis_mae_mm": 1.6315419265694768,
+        "world_aabb_envelope_iou": 0.5283704884096937,
+        "assigned_cell_midpoint_center_error_mm": 0.24271253483976407,
+        "assigned_cell_max_center_error_bound_mm": 0.615443448138818
+      },
+      {
+        "center_error_mm": 0.2084034840800156,
+        "size_axis_mae_mm": 1.3545256402259982,
+        "world_aabb_envelope_iou": 0.5467545689487562,
+        "assigned_cell_midpoint_center_error_mm": 0.20130045441759173,
+        "assigned_cell_max_center_error_bound_mm": 0.5692995561155558
+      }
+    ],
+    "cross_view_center_distance_mm": 0.33757340671315555
+  },
+  {
+    "case_key": "S031",
+    "object_id": "R030",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.26756931723829674,
+        "size_axis_mae_mm": 3.053102698197094,
+        "world_aabb_envelope_iou": 0.424276933630744,
+        "assigned_cell_midpoint_center_error_mm": 0.24105842067996847,
+        "assigned_cell_max_center_error_bound_mm": 0.6633687642557402
+      },
+      {
+        "center_error_mm": 0.3336590948423714,
+        "size_axis_mae_mm": 3.507634629743747,
+        "world_aabb_envelope_iou": 0.3700719325188728,
+        "assigned_cell_midpoint_center_error_mm": 0.35813548444094034,
+        "assigned_cell_max_center_error_bound_mm": 0.7542096257845357
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5843655461903229
+  },
+  {
+    "case_key": "S031",
+    "object_id": "R030",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.26186262946141814,
+        "size_axis_mae_mm": 3.077177587566812,
+        "world_aabb_envelope_iou": 0.4210628149883702,
+        "assigned_cell_midpoint_center_error_mm": 0.24105842067996847,
+        "assigned_cell_max_center_error_bound_mm": 0.6633687642557402
+      },
+      {
+        "center_error_mm": 0.33821597690564825,
+        "size_axis_mae_mm": 3.54607575896298,
+        "world_aabb_envelope_iou": 0.3654714094267203,
+        "assigned_cell_midpoint_center_error_mm": 0.35813548444094034,
+        "assigned_cell_max_center_error_bound_mm": 0.7542096257845357
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5835638285093273
+  },
+  {
+    "case_key": "S054",
+    "object_id": "R022",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.17060521822859726,
+        "size_axis_mae_mm": 0.9393232687175112,
+        "world_aabb_envelope_iou": 0.6990850300391981,
+        "assigned_cell_midpoint_center_error_mm": 0.18091746981268347,
+        "assigned_cell_max_center_error_bound_mm": 0.43413085120478606
+      },
+      {
+        "center_error_mm": 0.10050798822804523,
+        "size_axis_mae_mm": 1.4965332445279433,
+        "world_aabb_envelope_iou": 0.5877148800530237,
+        "assigned_cell_midpoint_center_error_mm": 0.10228389991976608,
+        "assigned_cell_max_center_error_bound_mm": 0.330324959544869
+      }
+    ],
+    "cross_view_center_distance_mm": 0.18950170451342066
+  },
+  {
+    "case_key": "S054",
+    "object_id": "R022",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.16971459393700133,
+        "size_axis_mae_mm": 0.9492418396024803,
+        "world_aabb_envelope_iou": 0.6935097147811041,
+        "assigned_cell_midpoint_center_error_mm": 0.18091746981268347,
+        "assigned_cell_max_center_error_bound_mm": 0.43413085120478606
+      },
+      {
+        "center_error_mm": 0.09787144587683504,
+        "size_axis_mae_mm": 1.5496528636682416,
+        "world_aabb_envelope_iou": 0.5756650496388327,
+        "assigned_cell_midpoint_center_error_mm": 0.10228389991976608,
+        "assigned_cell_max_center_error_bound_mm": 0.330324959544869
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1895696715315902
+  },
+  {
+    "case_key": "S012",
+    "object_id": "R073",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2230115158511268,
+        "size_axis_mae_mm": 0.9257440905022231,
+        "world_aabb_envelope_iou": 0.7143688265097672,
+        "assigned_cell_midpoint_center_error_mm": 0.18631965539994047,
+        "assigned_cell_max_center_error_bound_mm": 0.6168624126012008
+      },
+      {
+        "center_error_mm": 0.34866772781357186,
+        "size_axis_mae_mm": 1.1502898689488557,
+        "world_aabb_envelope_iou": 0.6812255193759377,
+        "assigned_cell_midpoint_center_error_mm": 0.3226428173734489,
+        "assigned_cell_max_center_error_bound_mm": 0.7173974018570147
+      }
+    ],
+    "cross_view_center_distance_mm": 0.21207913848649168
+  },
+  {
+    "case_key": "S012",
+    "object_id": "R073",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.21714782292668147,
+        "size_axis_mae_mm": 0.9146570963963448,
+        "world_aabb_envelope_iou": 0.7154434668514833,
+        "assigned_cell_midpoint_center_error_mm": 0.18631965539994047,
+        "assigned_cell_max_center_error_bound_mm": 0.6168624126012008
+      },
+      {
+        "center_error_mm": 0.3442583271734909,
+        "size_axis_mae_mm": 1.129301683449552,
+        "world_aabb_envelope_iou": 0.6855196546218877,
+        "assigned_cell_midpoint_center_error_mm": 0.3226428173734489,
+        "assigned_cell_max_center_error_bound_mm": 0.7173974018570147
+      }
+    ],
+    "cross_view_center_distance_mm": 0.21192069689264945
+  },
+  {
+    "case_key": "S036",
+    "object_id": "R036",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.24962681879648987,
+        "size_axis_mae_mm": 2.0087372547677647,
+        "world_aabb_envelope_iou": 0.6180246684597265,
+        "assigned_cell_midpoint_center_error_mm": 0.2554513636542262,
+        "assigned_cell_max_center_error_bound_mm": 0.6949466567039256
+      },
+      {
+        "center_error_mm": 0.32785777179085424,
+        "size_axis_mae_mm": 2.6864835289203826,
+        "world_aabb_envelope_iou": 0.5067479333488868,
+        "assigned_cell_midpoint_center_error_mm": 0.3024879750118848,
+        "assigned_cell_max_center_error_bound_mm": 0.6814562955604833
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3816983659139155
+  },
+  {
+    "case_key": "S036",
+    "object_id": "R036",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2549067413952248,
+        "size_axis_mae_mm": 1.9583847172850788,
+        "world_aabb_envelope_iou": 0.6254746531478705,
+        "assigned_cell_midpoint_center_error_mm": 0.2554513636542262,
+        "assigned_cell_max_center_error_bound_mm": 0.6949466567039256
+      },
+      {
+        "center_error_mm": 0.3298143812982325,
+        "size_axis_mae_mm": 2.6509060201754306,
+        "world_aabb_envelope_iou": 0.5103471583475632,
+        "assigned_cell_midpoint_center_error_mm": 0.3024879750118848,
+        "assigned_cell_max_center_error_bound_mm": 0.6814562955604833
+      }
+    ],
+    "cross_view_center_distance_mm": 0.38178327836030257
+  },
+  {
+    "case_key": "S015",
+    "object_id": "R050",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3215534696140908,
+        "size_axis_mae_mm": 0.9477456171387647,
+        "world_aabb_envelope_iou": 0.74858930011569,
+        "assigned_cell_midpoint_center_error_mm": 0.31563477365690157,
+        "assigned_cell_max_center_error_bound_mm": 0.7515909788239299
+      },
+      {
+        "center_error_mm": 0.19937702253333475,
+        "size_axis_mae_mm": 0.565496336243193,
+        "world_aabb_envelope_iou": 0.8207899663418512,
+        "assigned_cell_midpoint_center_error_mm": 0.19150669514509328,
+        "assigned_cell_max_center_error_bound_mm": 0.5688989730526516
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2745724951226503
+  },
+  {
+    "case_key": "S015",
+    "object_id": "R050",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3160859602200574,
+        "size_axis_mae_mm": 0.9554876264037446,
+        "world_aabb_envelope_iou": 0.7467346276837631,
+        "assigned_cell_midpoint_center_error_mm": 0.31563477365690157,
+        "assigned_cell_max_center_error_bound_mm": 0.7515909788239299
+      },
+      {
+        "center_error_mm": 0.1944984424264211,
+        "size_axis_mae_mm": 0.5983098645578871,
+        "world_aabb_envelope_iou": 0.8130242975806706,
+        "assigned_cell_midpoint_center_error_mm": 0.19150669514509328,
+        "assigned_cell_max_center_error_bound_mm": 0.5688989730526516
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2745638094456908
+  },
+  {
+    "case_key": "S022",
+    "object_id": "R052",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.16551862289009245,
+        "size_axis_mae_mm": 1.2653923926976283,
+        "world_aabb_envelope_iou": 0.7169753834352256,
+        "assigned_cell_midpoint_center_error_mm": 0.16113151573902015,
+        "assigned_cell_max_center_error_bound_mm": 0.6040699525553445
+      },
+      {
+        "center_error_mm": 0.2627931440153079,
+        "size_axis_mae_mm": 1.043084289397858,
+        "world_aabb_envelope_iou": 0.7308582726753036,
+        "assigned_cell_midpoint_center_error_mm": 0.24734237958870592,
+        "assigned_cell_max_center_error_bound_mm": 0.618456741782712
+      }
+    ],
+    "cross_view_center_distance_mm": 0.29453877958607166
+  },
+  {
+    "case_key": "S022",
+    "object_id": "R052",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.16970829409053542,
+        "size_axis_mae_mm": 1.2148989060942057,
+        "world_aabb_envelope_iou": 0.7259492169478753,
+        "assigned_cell_midpoint_center_error_mm": 0.16113151573902015,
+        "assigned_cell_max_center_error_bound_mm": 0.6040699525553445
+      },
+      {
+        "center_error_mm": 0.25981151356132637,
+        "size_axis_mae_mm": 1.0131987218928507,
+        "world_aabb_envelope_iou": 0.7380673923962303,
+        "assigned_cell_midpoint_center_error_mm": 0.24734237958870592,
+        "assigned_cell_max_center_error_bound_mm": 0.618456741782712
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2949320834918994
+  },
+  {
+    "case_key": "S008",
+    "object_id": "R043",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.27603306763677327,
+        "size_axis_mae_mm": 1.5481646405506375,
+        "world_aabb_envelope_iou": 0.6282083369302748,
+        "assigned_cell_midpoint_center_error_mm": 0.2530279090456717,
+        "assigned_cell_max_center_error_bound_mm": 0.6632133396333925
+      },
+      {
+        "center_error_mm": 0.21505511165184055,
+        "size_axis_mae_mm": 2.2781245982446365,
+        "world_aabb_envelope_iou": 0.4759533537987125,
+        "assigned_cell_midpoint_center_error_mm": 0.206353564976744,
+        "assigned_cell_max_center_error_bound_mm": 0.5700050417118254
+      }
+    ],
+    "cross_view_center_distance_mm": 0.14899747860007256
+  },
+  {
+    "case_key": "S008",
+    "object_id": "R043",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.27488343053444575,
+        "size_axis_mae_mm": 1.5382989102175875,
+        "world_aabb_envelope_iou": 0.621983134898575,
+        "assigned_cell_midpoint_center_error_mm": 0.2530279090456717,
+        "assigned_cell_max_center_error_bound_mm": 0.6632133396333925
+      },
+      {
+        "center_error_mm": 0.21691677826316855,
+        "size_axis_mae_mm": 2.3390956750116736,
+        "world_aabb_envelope_iou": 0.4642870957512092,
+        "assigned_cell_midpoint_center_error_mm": 0.206353564976744,
+        "assigned_cell_max_center_error_bound_mm": 0.5700050417118254
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1482260862071412
+  },
+  {
+    "case_key": "S013",
+    "object_id": "R049",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.16751494875238912,
+        "size_axis_mae_mm": 3.36795890093449,
+        "world_aabb_envelope_iou": 0.37612293130387026,
+        "assigned_cell_midpoint_center_error_mm": 0.13286035482174566,
+        "assigned_cell_max_center_error_bound_mm": 0.5618016652031476
+      },
+      {
+        "center_error_mm": 0.30054288257699047,
+        "size_axis_mae_mm": 3.9501134210306446,
+        "world_aabb_envelope_iou": 0.3085886812769236,
+        "assigned_cell_midpoint_center_error_mm": 0.2935157808441099,
+        "assigned_cell_max_center_error_bound_mm": 0.685841566634499
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3674607513567869
+  },
+  {
+    "case_key": "S013",
+    "object_id": "R049",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.16812869327547703,
+        "size_axis_mae_mm": 3.379022967961612,
+        "world_aabb_envelope_iou": 0.37497675548693277,
+        "assigned_cell_midpoint_center_error_mm": 0.13286035482174566,
+        "assigned_cell_max_center_error_bound_mm": 0.5618016652031476
+      },
+      {
+        "center_error_mm": 0.2973097706214381,
+        "size_axis_mae_mm": 3.953404784901059,
+        "world_aabb_envelope_iou": 0.3082314692155056,
+        "assigned_cell_midpoint_center_error_mm": 0.2935157808441099,
+        "assigned_cell_max_center_error_bound_mm": 0.685841566634499
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3678336639443622
+  },
+  {
+    "case_key": "S044",
+    "object_id": "R061",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2700974654599861,
+        "size_axis_mae_mm": 3.0943757326649988,
+        "world_aabb_envelope_iou": 0.34256696918223156,
+        "assigned_cell_midpoint_center_error_mm": 0.26322548427772646,
+        "assigned_cell_max_center_error_bound_mm": 0.7011137804776613
+      },
+      {
+        "center_error_mm": 0.25450346386885137,
+        "size_axis_mae_mm": 4.452902850962787,
+        "world_aabb_envelope_iou": 0.16857246046327587,
+        "assigned_cell_midpoint_center_error_mm": 0.23581731167056635,
+        "assigned_cell_max_center_error_bound_mm": 0.60227498346713
+      }
+    ],
+    "cross_view_center_distance_mm": 0.390836107670405
+  },
+  {
+    "case_key": "S044",
+    "object_id": "R061",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.27426829347318604,
+        "size_axis_mae_mm": 3.1300124092165085,
+        "world_aabb_envelope_iou": 0.33767088012450364,
+        "assigned_cell_midpoint_center_error_mm": 0.26322548427772646,
+        "assigned_cell_max_center_error_bound_mm": 0.7011137804776613
+      },
+      {
+        "center_error_mm": 0.25080269724661647,
+        "size_axis_mae_mm": 4.485778918245509,
+        "world_aabb_envelope_iou": 0.1657341966715633,
+        "assigned_cell_midpoint_center_error_mm": 0.23581731167056635,
+        "assigned_cell_max_center_error_bound_mm": 0.60227498346713
+      }
+    ],
+    "cross_view_center_distance_mm": 0.39172823307705623
+  },
+  {
+    "case_key": "S037",
+    "object_id": "R044",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.08784494043158256,
+        "size_axis_mae_mm": 5.679237993732468,
+        "world_aabb_envelope_iou": 0.08195591756719398,
+        "assigned_cell_midpoint_center_error_mm": 0.0941998004849148,
+        "assigned_cell_max_center_error_bound_mm": 0.5394569745638484
+      },
+      {
+        "center_error_mm": 0.1315337080972262,
+        "size_axis_mae_mm": 6.3844884212107305,
+        "world_aabb_envelope_iou": 0.04889100239599797,
+        "assigned_cell_midpoint_center_error_mm": 0.13216933440162637,
+        "assigned_cell_max_center_error_bound_mm": 0.5181785580800119
+      }
+    ],
+    "cross_view_center_distance_mm": 0.17743084732975312
+  },
+  {
+    "case_key": "S037",
+    "object_id": "R044",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.08405090682024749,
+        "size_axis_mae_mm": 5.698968306982585,
+        "world_aabb_envelope_iou": 0.0808981469332625,
+        "assigned_cell_midpoint_center_error_mm": 0.0941998004849148,
+        "assigned_cell_max_center_error_bound_mm": 0.5394569745638484
+      },
+      {
+        "center_error_mm": 0.1333645304051622,
+        "size_axis_mae_mm": 6.40573431738391,
+        "world_aabb_envelope_iou": 0.04806458448373186,
+        "assigned_cell_midpoint_center_error_mm": 0.13216933440162637,
+        "assigned_cell_max_center_error_bound_mm": 0.5181785580800119
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1768603324435839
+  },
+  {
+    "case_key": "S054",
+    "object_id": "R075",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.15862362409026087,
+        "size_axis_mae_mm": 3.097550117895409,
+        "world_aabb_envelope_iou": 0.2920745624175827,
+        "assigned_cell_midpoint_center_error_mm": 0.13551936224842187,
+        "assigned_cell_max_center_error_bound_mm": 0.3804653226906232
+      },
+      {
+        "center_error_mm": 0.17307573732887063,
+        "size_axis_mae_mm": 4.049670724305432,
+        "world_aabb_envelope_iou": 0.17809552071098195,
+        "assigned_cell_midpoint_center_error_mm": 0.16896226340373616,
+        "assigned_cell_max_center_error_bound_mm": 0.39162346370420736
+      }
+    ],
+    "cross_view_center_distance_mm": 0.24177786308902355
+  },
+  {
+    "case_key": "S054",
+    "object_id": "R075",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.15600882377462036,
+        "size_axis_mae_mm": 3.1076497150373696,
+        "world_aabb_envelope_iou": 0.29042461929936925,
+        "assigned_cell_midpoint_center_error_mm": 0.13551936224842187,
+        "assigned_cell_max_center_error_bound_mm": 0.3804653226906232
+      },
+      {
+        "center_error_mm": 0.1711362903093624,
+        "size_axis_mae_mm": 4.059227878848541,
+        "world_aabb_envelope_iou": 0.17698996271035305,
+        "assigned_cell_midpoint_center_error_mm": 0.16896226340373616,
+        "assigned_cell_max_center_error_bound_mm": 0.39162346370420736
+      }
+    ],
+    "cross_view_center_distance_mm": 0.24165983393892204
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R007",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3389840224786333,
+        "size_axis_mae_mm": 1.8988711691317643,
+        "world_aabb_envelope_iou": 0.44594819487451054,
+        "assigned_cell_midpoint_center_error_mm": 0.3074534707027845,
+        "assigned_cell_max_center_error_bound_mm": 0.7223783525106289
+      },
+      {
+        "center_error_mm": 0.18256402278371314,
+        "size_axis_mae_mm": 1.7249003753727534,
+        "world_aabb_envelope_iou": 0.4914260789343789,
+        "assigned_cell_midpoint_center_error_mm": 0.21573083014032535,
+        "assigned_cell_max_center_error_bound_mm": 0.5879858700624786
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4755885638307429
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R007",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3335782646621964,
+        "size_axis_mae_mm": 1.8280333997911475,
+        "world_aabb_envelope_iou": 0.45786702305004257,
+        "assigned_cell_midpoint_center_error_mm": 0.3074534707027845,
+        "assigned_cell_max_center_error_bound_mm": 0.7223783525106289
+      },
+      {
+        "center_error_mm": 0.18554667618747844,
+        "size_axis_mae_mm": 1.654406792123934,
+        "world_aabb_envelope_iou": 0.5047356940874391,
+        "assigned_cell_midpoint_center_error_mm": 0.21573083014032535,
+        "assigned_cell_max_center_error_bound_mm": 0.5879858700624786
+      }
+    ],
+    "cross_view_center_distance_mm": 0.47532278761498004
+  },
+  {
+    "case_key": "S014",
+    "object_id": "R018",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.31190244251478483,
+        "size_axis_mae_mm": 2.6984658404415405,
+        "world_aabb_envelope_iou": 0.3766054130995397,
+        "assigned_cell_midpoint_center_error_mm": 0.33867611104803097,
+        "assigned_cell_max_center_error_bound_mm": 0.7830657959499943
+      },
+      {
+        "center_error_mm": 0.2358796013589167,
+        "size_axis_mae_mm": 2.256922279217733,
+        "world_aabb_envelope_iou": 0.4382675743416239,
+        "assigned_cell_midpoint_center_error_mm": 0.25525374317554167,
+        "assigned_cell_max_center_error_bound_mm": 0.6434828802926612
+      }
+    ],
+    "cross_view_center_distance_mm": 0.26712683395083825
+  },
+  {
+    "case_key": "S014",
+    "object_id": "R018",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3142809258807594,
+        "size_axis_mae_mm": 2.656909149473911,
+        "world_aabb_envelope_iou": 0.3817583621858154,
+        "assigned_cell_midpoint_center_error_mm": 0.33867611104803097,
+        "assigned_cell_max_center_error_bound_mm": 0.7830657959499943
+      },
+      {
+        "center_error_mm": 0.23666493710769862,
+        "size_axis_mae_mm": 2.201857303371853,
+        "world_aabb_envelope_iou": 0.44611128699215535,
+        "assigned_cell_midpoint_center_error_mm": 0.25525374317554167,
+        "assigned_cell_max_center_error_bound_mm": 0.6434828802926612
+      }
+    ],
+    "cross_view_center_distance_mm": 0.26717751363002734
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R013",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.35777286502797856,
+        "size_axis_mae_mm": 2.2759729861682083,
+        "world_aabb_envelope_iou": 0.5104631854607712,
+        "assigned_cell_midpoint_center_error_mm": 0.3311227998391483,
+        "assigned_cell_max_center_error_bound_mm": 0.7582486088095081
+      },
+      {
+        "center_error_mm": 0.2001566234207221,
+        "size_axis_mae_mm": 1.8929412700630177,
+        "world_aabb_envelope_iou": 0.5665653411904211,
+        "assigned_cell_midpoint_center_error_mm": 0.18009464836510813,
+        "assigned_cell_max_center_error_bound_mm": 0.5612379078751933
+      }
+    ],
+    "cross_view_center_distance_mm": 0.2688341306480836
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R013",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.35408887295573654,
+        "size_axis_mae_mm": 2.2346012655171434,
+        "world_aabb_envelope_iou": 0.5161471175598715,
+        "assigned_cell_midpoint_center_error_mm": 0.3311227998391483,
+        "assigned_cell_max_center_error_bound_mm": 0.7582486088095081
+      },
+      {
+        "center_error_mm": 0.19640951358955056,
+        "size_axis_mae_mm": 1.8662206211927164,
+        "world_aabb_envelope_iou": 0.570490441374338,
+        "assigned_cell_midpoint_center_error_mm": 0.18009464836510813,
+        "assigned_cell_max_center_error_bound_mm": 0.5612379078751933
+      }
+    ],
+    "cross_view_center_distance_mm": 0.268320592953767
+  },
+  {
+    "case_key": "S052",
+    "object_id": "R031",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.16973951611686258,
+        "size_axis_mae_mm": 6.195474697370194,
+        "world_aabb_envelope_iou": 0.05017287316214173,
+        "assigned_cell_midpoint_center_error_mm": 0.17802327132869727,
+        "assigned_cell_max_center_error_bound_mm": 0.4270427331993625
+      },
+      {
+        "center_error_mm": 0.17170090297540166,
+        "size_axis_mae_mm": 6.5889528115757345,
+        "world_aabb_envelope_iou": 0.035558946533304756,
+        "assigned_cell_midpoint_center_error_mm": 0.15798279917763272,
+        "assigned_cell_max_center_error_bound_mm": 0.37956225438757124
+      }
+    ],
+    "cross_view_center_distance_mm": 0.20386555883279642
+  },
+  {
+    "case_key": "S052",
+    "object_id": "R031",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.17041567606993877,
+        "size_axis_mae_mm": 6.199609520388047,
+        "world_aabb_envelope_iou": 0.050010022214985704,
+        "assigned_cell_midpoint_center_error_mm": 0.17802327132869727,
+        "assigned_cell_max_center_error_bound_mm": 0.4270427331993625
+      },
+      {
+        "center_error_mm": 0.16927650426145235,
+        "size_axis_mae_mm": 6.5934510936885,
+        "world_aabb_envelope_iou": 0.03540979460438887,
+        "assigned_cell_midpoint_center_error_mm": 0.15798279917763272,
+        "assigned_cell_max_center_error_bound_mm": 0.37956225438757124
+      }
+    ],
+    "cross_view_center_distance_mm": 0.20398757488016256
+  },
+  {
+    "case_key": "S003",
+    "object_id": "R014",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.23728599439143996,
+        "size_axis_mae_mm": 2.6561709360225456,
+        "world_aabb_envelope_iou": 0.35689508475834725,
+        "assigned_cell_midpoint_center_error_mm": 0.25848991112421876,
+        "assigned_cell_max_center_error_bound_mm": 0.6742351726483725
+      },
+      {
+        "center_error_mm": 0.1069535156524627,
+        "size_axis_mae_mm": 1.6671237583414615,
+        "world_aabb_envelope_iou": 0.5514882731455439,
+        "assigned_cell_midpoint_center_error_mm": 0.1202021362573624,
+        "assigned_cell_max_center_error_bound_mm": 0.4923530860898758
+      }
+    ],
+    "cross_view_center_distance_mm": 0.20846892246016804
+  },
+  {
+    "case_key": "S003",
+    "object_id": "R014",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.23985992453858582,
+        "size_axis_mae_mm": 2.6202931064354273,
+        "world_aabb_envelope_iou": 0.36047295734968526,
+        "assigned_cell_midpoint_center_error_mm": 0.25848991112421876,
+        "assigned_cell_max_center_error_bound_mm": 0.6742351726483725
+      },
+      {
+        "center_error_mm": 0.10596292765734602,
+        "size_axis_mae_mm": 1.6328083804746008,
+        "world_aabb_envelope_iou": 0.5580826835841655,
+        "assigned_cell_midpoint_center_error_mm": 0.1202021362573624,
+        "assigned_cell_max_center_error_bound_mm": 0.4923530860898758
+      }
+    ],
+    "cross_view_center_distance_mm": 0.20921572870340022
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R039",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.16239250168421612,
+        "size_axis_mae_mm": 1.1033994215057643,
+        "world_aabb_envelope_iou": 0.6861409915677692,
+        "assigned_cell_midpoint_center_error_mm": 0.13667886369770296,
+        "assigned_cell_max_center_error_bound_mm": 0.5542178847778174
+      },
+      {
+        "center_error_mm": 0.3089732905156909,
+        "size_axis_mae_mm": 1.4506759051890816,
+        "world_aabb_envelope_iou": 0.610564543029198,
+        "assigned_cell_midpoint_center_error_mm": 0.30060199150861333,
+        "assigned_cell_max_center_error_bound_mm": 0.6766801995278701
+      }
+    ],
+    "cross_view_center_distance_mm": 0.16312285198314644
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R039",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.1572066924512754,
+        "size_axis_mae_mm": 1.0933494893040665,
+        "world_aabb_envelope_iou": 0.6889520980176093,
+        "assigned_cell_midpoint_center_error_mm": 0.13667886369770296,
+        "assigned_cell_max_center_error_bound_mm": 0.5542178847778174
+      },
+      {
+        "center_error_mm": 0.30505159804293425,
+        "size_axis_mae_mm": 1.4648836182822347,
+        "world_aabb_envelope_iou": 0.6094812019940339,
+        "assigned_cell_midpoint_center_error_mm": 0.30060199150861333,
+        "assigned_cell_max_center_error_bound_mm": 0.6766801995278701
+      }
+    ],
+    "cross_view_center_distance_mm": 0.16317067802429974
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R056",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.23838125047643072,
+        "size_axis_mae_mm": 1.5769610184690552,
+        "world_aabb_envelope_iou": 0.4187643090118089,
+        "assigned_cell_midpoint_center_error_mm": 0.27400721042763915,
+        "assigned_cell_max_center_error_bound_mm": 0.6822074065993764
+      },
+      {
+        "center_error_mm": 0.13859886513313982,
+        "size_axis_mae_mm": 1.962841688294412,
+        "world_aabb_envelope_iou": 0.38159926943482336,
+        "assigned_cell_midpoint_center_error_mm": 0.14978334860563305,
+        "assigned_cell_max_center_error_bound_mm": 0.5011762703229744
+      }
+    ],
+    "cross_view_center_distance_mm": 0.198880543316439
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R056",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2394879124624677,
+        "size_axis_mae_mm": 1.5853752714705687,
+        "world_aabb_envelope_iou": 0.42076075581177286,
+        "assigned_cell_midpoint_center_error_mm": 0.27400721042763915,
+        "assigned_cell_max_center_error_bound_mm": 0.6822074065993764
+      },
+      {
+        "center_error_mm": 0.1372338526381142,
+        "size_axis_mae_mm": 1.967289016109758,
+        "world_aabb_envelope_iou": 0.3814680674251093,
+        "assigned_cell_midpoint_center_error_mm": 0.14978334860563305,
+        "assigned_cell_max_center_error_bound_mm": 0.5011762703229744
+      }
+    ],
+    "cross_view_center_distance_mm": 0.19939008520752607
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R035",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.18736424947160676,
+        "size_axis_mae_mm": 3.807259000235764,
+        "world_aabb_envelope_iou": 0.23935132866012257,
+        "assigned_cell_midpoint_center_error_mm": 0.18529983483011161,
+        "assigned_cell_max_center_error_bound_mm": 0.5807826563459202
+      },
+      {
+        "center_error_mm": 0.2229394050341828,
+        "size_axis_mae_mm": 3.107848555628935,
+        "world_aabb_envelope_iou": 0.2798415671706511,
+        "assigned_cell_midpoint_center_error_mm": 0.19115894777962716,
+        "assigned_cell_max_center_error_bound_mm": 0.5431374072950642
+      }
+    ],
+    "cross_view_center_distance_mm": 0.23576445280434444
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R035",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.18659428182539406,
+        "size_axis_mae_mm": 3.742943323216411,
+        "world_aabb_envelope_iou": 0.24452718315907065,
+        "assigned_cell_midpoint_center_error_mm": 0.18529983483011161,
+        "assigned_cell_max_center_error_bound_mm": 0.5807826563459202
+      },
+      {
+        "center_error_mm": 0.21624579570086672,
+        "size_axis_mae_mm": 3.0487872508652356,
+        "world_aabb_envelope_iou": 0.28529468878403447,
+        "assigned_cell_midpoint_center_error_mm": 0.19115894777962716,
+        "assigned_cell_max_center_error_bound_mm": 0.5431374072950642
+      }
+    ],
+    "cross_view_center_distance_mm": 0.23633718919525937
+  },
+  {
+    "case_key": "S003",
+    "object_id": "R062",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2685785610251656,
+        "size_axis_mae_mm": 1.5915720680344874,
+        "world_aabb_envelope_iou": 0.5941097116181887,
+        "assigned_cell_midpoint_center_error_mm": 0.2821104484482763,
+        "assigned_cell_max_center_error_bound_mm": 0.7134066089650358
+      },
+      {
+        "center_error_mm": 0.29265767994220654,
+        "size_axis_mae_mm": 1.754232963001252,
+        "world_aabb_envelope_iou": 0.5935718655897854,
+        "assigned_cell_midpoint_center_error_mm": 0.2720680560780457,
+        "assigned_cell_max_center_error_bound_mm": 0.6522032339245241
+      }
+    ],
+    "cross_view_center_distance_mm": 0.43818205349684264
+  },
+  {
+    "case_key": "S003",
+    "object_id": "R062",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.27287504685616387,
+        "size_axis_mae_mm": 1.6076830103728856,
+        "world_aabb_envelope_iou": 0.5913497802867264,
+        "assigned_cell_midpoint_center_error_mm": 0.2821104484482763,
+        "assigned_cell_max_center_error_bound_mm": 0.7134066089650358
+      },
+      {
+        "center_error_mm": 0.29025935255037144,
+        "size_axis_mae_mm": 1.7216869624330198,
+        "world_aabb_envelope_iou": 0.5969667075572395,
+        "assigned_cell_midpoint_center_error_mm": 0.2720680560780457,
+        "assigned_cell_max_center_error_bound_mm": 0.6522032339245241
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4384500115457096
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R041",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.20799992942671308,
+        "size_axis_mae_mm": 2.7485954860120834,
+        "world_aabb_envelope_iou": 0.4745834303076063,
+        "assigned_cell_midpoint_center_error_mm": 0.18562309914082173,
+        "assigned_cell_max_center_error_bound_mm": 0.5826790852989814
+      },
+      {
+        "center_error_mm": 0.2772033738000945,
+        "size_axis_mae_mm": 0.9607542194642456,
+        "world_aabb_envelope_iou": 0.7061123773897932,
+        "assigned_cell_midpoint_center_error_mm": 0.2821934185183034,
+        "assigned_cell_max_center_error_bound_mm": 0.6626848037724576
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3853409401154734
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R041",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.20107043805225935,
+        "size_axis_mae_mm": 2.7265641625034682,
+        "world_aabb_envelope_iou": 0.47587924161749084,
+        "assigned_cell_midpoint_center_error_mm": 0.18562309914082173,
+        "assigned_cell_max_center_error_bound_mm": 0.5826790852989814
+      },
+      {
+        "center_error_mm": 0.2780008926679682,
+        "size_axis_mae_mm": 0.9458268519541843,
+        "world_aabb_envelope_iou": 0.7038931957028525,
+        "assigned_cell_midpoint_center_error_mm": 0.2821934185183034,
+        "assigned_cell_max_center_error_bound_mm": 0.6626848037724576
+      }
+    ],
+    "cross_view_center_distance_mm": 0.38428755693748207
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R053",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2497507335070893,
+        "size_axis_mae_mm": 4.08705137318676,
+        "world_aabb_envelope_iou": 0.1683940683621474,
+        "assigned_cell_midpoint_center_error_mm": 0.2518759325259389,
+        "assigned_cell_max_center_error_bound_mm": 0.6571198455253676
+      },
+      {
+        "center_error_mm": 0.24444443058474652,
+        "size_axis_mae_mm": 3.8370197069030056,
+        "world_aabb_envelope_iou": 0.18291378034626582,
+        "assigned_cell_midpoint_center_error_mm": 0.2509894989203391,
+        "assigned_cell_max_center_error_bound_mm": 0.6244046407066105
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4935578116077308
+  },
+  {
+    "case_key": "S004",
+    "object_id": "R053",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.24963189627221552,
+        "size_axis_mae_mm": 4.028676979796378,
+        "world_aabb_envelope_iou": 0.17118006880382508,
+        "assigned_cell_midpoint_center_error_mm": 0.2518759325259389,
+        "assigned_cell_max_center_error_bound_mm": 0.6571198455253676
+      },
+      {
+        "center_error_mm": 0.24480097448266497,
+        "size_axis_mae_mm": 3.8478012031641735,
+        "world_aabb_envelope_iou": 0.18265065234417133,
+        "assigned_cell_midpoint_center_error_mm": 0.2509894989203391,
+        "assigned_cell_max_center_error_bound_mm": 0.6244046407066105
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4942472928543072
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R026",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.187810308405895,
+        "size_axis_mae_mm": 1.7303973154690822,
+        "world_aabb_envelope_iou": 0.5138297522502772,
+        "assigned_cell_midpoint_center_error_mm": 0.18504303512412704,
+        "assigned_cell_max_center_error_bound_mm": 0.5913328973183307
+      },
+      {
+        "center_error_mm": 0.23702328930500724,
+        "size_axis_mae_mm": 2.1904379032290415,
+        "world_aabb_envelope_iou": 0.4188016135711017,
+        "assigned_cell_midpoint_center_error_mm": 0.21271709553575444,
+        "assigned_cell_max_center_error_bound_mm": 0.5874606296025477
+      }
+    ],
+    "cross_view_center_distance_mm": 0.37964653805098075
+  },
+  {
+    "case_key": "S001",
+    "object_id": "R026",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.18736260621856207,
+        "size_axis_mae_mm": 1.7431798639312046,
+        "world_aabb_envelope_iou": 0.508553843405054,
+        "assigned_cell_midpoint_center_error_mm": 0.18504303512412704,
+        "assigned_cell_max_center_error_bound_mm": 0.5913328973183307
+      },
+      {
+        "center_error_mm": 0.23572270633587894,
+        "size_axis_mae_mm": 2.198038238359245,
+        "world_aabb_envelope_iou": 0.41366672470394755,
+        "assigned_cell_midpoint_center_error_mm": 0.21271709553575444,
+        "assigned_cell_max_center_error_bound_mm": 0.5874606296025477
+      }
+    ],
+    "cross_view_center_distance_mm": 0.37980798715277936
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R012",
+    "cohort": "optimization_resubstitution",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.18805387805265486,
+        "size_axis_mae_mm": 1.5498292907605073,
+        "world_aabb_envelope_iou": 0.5466655877819405,
+        "assigned_cell_midpoint_center_error_mm": 0.1744866103251837,
+        "assigned_cell_max_center_error_bound_mm": 0.6060630276225163
+      },
+      {
+        "center_error_mm": 0.2591044359733618,
+        "size_axis_mae_mm": 0.6778490572050583,
+        "world_aabb_envelope_iou": 0.777772559637061,
+        "assigned_cell_midpoint_center_error_mm": 0.2740549210022893,
+        "assigned_cell_max_center_error_bound_mm": 0.6446278556082461
+      }
+    ],
+    "cross_view_center_distance_mm": 0.24175101790379858
+  },
+  {
+    "case_key": "S007",
+    "object_id": "R012",
+    "cohort": "optimization_resubstitution",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.19121186842700386,
+        "size_axis_mae_mm": 1.5116771312628179,
+        "world_aabb_envelope_iou": 0.5577749918725142,
+        "assigned_cell_midpoint_center_error_mm": 0.1744866103251837,
+        "assigned_cell_max_center_error_bound_mm": 0.6060630276225163
+      },
+      {
+        "center_error_mm": 0.263619603703091,
+        "size_axis_mae_mm": 0.6429262936927554,
+        "world_aabb_envelope_iou": 0.7805805417097659,
+        "assigned_cell_midpoint_center_error_mm": 0.2740549210022893,
+        "assigned_cell_max_center_error_bound_mm": 0.6446278556082461
+      }
+    ],
+    "cross_view_center_distance_mm": 0.24116158962957063
+  },
+  {
+    "case_key": "S051",
+    "object_id": "R051",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.08726860685966359,
+        "size_axis_mae_mm": 2.543502408954017,
+        "world_aabb_envelope_iou": 0.35858373049942127,
+        "assigned_cell_midpoint_center_error_mm": 0.09912315947456253,
+        "assigned_cell_max_center_error_bound_mm": 0.34922502948698425
+      },
+      {
+        "center_error_mm": 0.16100978349440317,
+        "size_axis_mae_mm": 3.426095365043776,
+        "world_aabb_envelope_iou": 0.23252150584712147,
+        "assigned_cell_midpoint_center_error_mm": 0.14833942420869697,
+        "assigned_cell_max_center_error_bound_mm": 0.36743297698925287
+      }
+    ],
+    "cross_view_center_distance_mm": 0.18426211783554358
+  },
+  {
+    "case_key": "S051",
+    "object_id": "R051",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.08567583634549687,
+        "size_axis_mae_mm": 2.5819656049843114,
+        "world_aabb_envelope_iou": 0.3521710530225279,
+        "assigned_cell_midpoint_center_error_mm": 0.09912315947456253,
+        "assigned_cell_max_center_error_bound_mm": 0.34922502948698425
+      },
+      {
+        "center_error_mm": 0.15952890482472584,
+        "size_axis_mae_mm": 3.4602540906044044,
+        "world_aabb_envelope_iou": 0.22828392884268064,
+        "assigned_cell_midpoint_center_error_mm": 0.14833942420869697,
+        "assigned_cell_max_center_error_bound_mm": 0.36743297698925287
+      }
+    ],
+    "cross_view_center_distance_mm": 0.18452611853705186
+  },
+  {
+    "case_key": "S006",
+    "object_id": "R054",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.22163074178767883,
+        "size_axis_mae_mm": 2.138089197746652,
+        "world_aabb_envelope_iou": 0.4827176456055459,
+        "assigned_cell_midpoint_center_error_mm": 0.2321133928716071,
+        "assigned_cell_max_center_error_bound_mm": 0.6392496582119296
+      },
+      {
+        "center_error_mm": 0.19734260688745747,
+        "size_axis_mae_mm": 2.4111253721978105,
+        "world_aabb_envelope_iou": 0.45666945989262964,
+        "assigned_cell_midpoint_center_error_mm": 0.17540266107934302,
+        "assigned_cell_max_center_error_bound_mm": 0.5527635488515944
+      }
+    ],
+    "cross_view_center_distance_mm": 0.33011147125066675
+  },
+  {
+    "case_key": "S006",
+    "object_id": "R054",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.21875561639328966,
+        "size_axis_mae_mm": 2.1364486741527706,
+        "world_aabb_envelope_iou": 0.4837396068180976,
+        "assigned_cell_midpoint_center_error_mm": 0.2321133928716071,
+        "assigned_cell_max_center_error_bound_mm": 0.6392496582119296
+      },
+      {
+        "center_error_mm": 0.1938745073157218,
+        "size_axis_mae_mm": 2.4055308894141594,
+        "world_aabb_envelope_iou": 0.45699038202794834,
+        "assigned_cell_midpoint_center_error_mm": 0.17540266107934302,
+        "assigned_cell_max_center_error_bound_mm": 0.5527635488515944
+      }
+    ],
+    "cross_view_center_distance_mm": 0.33031252259630545
+  },
+  {
+    "case_key": "S018",
+    "object_id": "R011",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2090658240612933,
+        "size_axis_mae_mm": 1.975217590513516,
+        "world_aabb_envelope_iou": 0.5692848941039411,
+        "assigned_cell_midpoint_center_error_mm": 0.2035688274196762,
+        "assigned_cell_max_center_error_bound_mm": 0.6407203453141113
+      },
+      {
+        "center_error_mm": 0.22079042426896314,
+        "size_axis_mae_mm": 2.4741462913303613,
+        "world_aabb_envelope_iou": 0.5366865721535001,
+        "assigned_cell_midpoint_center_error_mm": 0.239225793098486,
+        "assigned_cell_max_center_error_bound_mm": 0.6346140000854849
+      }
+    ],
+    "cross_view_center_distance_mm": 0.3984766358283743
+  },
+  {
+    "case_key": "S018",
+    "object_id": "R011",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.20465373748933224,
+        "size_axis_mae_mm": 1.9832040560122968,
+        "world_aabb_envelope_iou": 0.568213730138866,
+        "assigned_cell_midpoint_center_error_mm": 0.2035688274196762,
+        "assigned_cell_max_center_error_bound_mm": 0.6407203453141113
+      },
+      {
+        "center_error_mm": 0.22198686843525042,
+        "size_axis_mae_mm": 2.448751647983843,
+        "world_aabb_envelope_iou": 0.5393369281823689,
+        "assigned_cell_midpoint_center_error_mm": 0.239225793098486,
+        "assigned_cell_max_center_error_bound_mm": 0.6346140000854849
+      }
+    ],
+    "cross_view_center_distance_mm": 0.39796081325534655
+  },
+  {
+    "case_key": "S027",
+    "object_id": "R037",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.22209644143055732,
+        "size_axis_mae_mm": 3.0724689392797053,
+        "world_aabb_envelope_iou": 0.3644280474262301,
+        "assigned_cell_midpoint_center_error_mm": 0.20207904787080394,
+        "assigned_cell_max_center_error_bound_mm": 0.6335571513278336
+      },
+      {
+        "center_error_mm": 0.27493615395316634,
+        "size_axis_mae_mm": 3.70893542636802,
+        "world_aabb_envelope_iou": 0.2826079729344485,
+        "assigned_cell_midpoint_center_error_mm": 0.2519393864395497,
+        "assigned_cell_max_center_error_bound_mm": 0.6143706294592576
+      }
+    ],
+    "cross_view_center_distance_mm": 0.08795365030510327
+  },
+  {
+    "case_key": "S027",
+    "object_id": "R037",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2247738671854678,
+        "size_axis_mae_mm": 3.1014205872016145,
+        "world_aabb_envelope_iou": 0.3605016678012495,
+        "assigned_cell_midpoint_center_error_mm": 0.20207904787080394,
+        "assigned_cell_max_center_error_bound_mm": 0.6335571513278336
+      },
+      {
+        "center_error_mm": 0.277405079962699,
+        "size_axis_mae_mm": 3.721841879972988,
+        "world_aabb_envelope_iou": 0.2811045831699898,
+        "assigned_cell_midpoint_center_error_mm": 0.2519393864395497,
+        "assigned_cell_max_center_error_bound_mm": 0.6143706294592576
+      }
+    ],
+    "cross_view_center_distance_mm": 0.08783470481980077
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R020",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2582815186705809,
+        "size_axis_mae_mm": 2.0222036251099857,
+        "world_aabb_envelope_iou": 0.5567822339762237,
+        "assigned_cell_midpoint_center_error_mm": 0.22516803697525756,
+        "assigned_cell_max_center_error_bound_mm": 0.657119060979373
+      },
+      {
+        "center_error_mm": 0.22785049414717432,
+        "size_axis_mae_mm": 2.866162199478879,
+        "world_aabb_envelope_iou": 0.4664840332319806,
+        "assigned_cell_midpoint_center_error_mm": 0.2439524753062098,
+        "assigned_cell_max_center_error_bound_mm": 0.6022692777444175
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4365501712452312
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R020",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2594451788502964,
+        "size_axis_mae_mm": 2.0433853966385924,
+        "world_aabb_envelope_iou": 0.556416443687821,
+        "assigned_cell_midpoint_center_error_mm": 0.22516803697525756,
+        "assigned_cell_max_center_error_bound_mm": 0.657119060979373
+      },
+      {
+        "center_error_mm": 0.2266115573241506,
+        "size_axis_mae_mm": 2.8718606922077075,
+        "world_aabb_envelope_iou": 0.4659147619404193,
+        "assigned_cell_midpoint_center_error_mm": 0.2439524753062098,
+        "assigned_cell_max_center_error_bound_mm": 0.6022692777444175
+      }
+    ],
+    "cross_view_center_distance_mm": 0.43679400664530904
+  },
+  {
+    "case_key": "S041",
+    "object_id": "R025",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.2115594974546863,
+        "size_axis_mae_mm": 1.6527160586426397,
+        "world_aabb_envelope_iou": 0.48879608540369884,
+        "assigned_cell_midpoint_center_error_mm": 0.23215246720264238,
+        "assigned_cell_max_center_error_bound_mm": 0.6710816306103776
+      },
+      {
+        "center_error_mm": 0.25856371658642435,
+        "size_axis_mae_mm": 2.609632329704545,
+        "world_aabb_envelope_iou": 0.2639728154473413,
+        "assigned_cell_midpoint_center_error_mm": 0.25034263076617286,
+        "assigned_cell_max_center_error_bound_mm": 0.6288127104793473
+      }
+    ],
+    "cross_view_center_distance_mm": 0.4467737306366758
+  },
+  {
+    "case_key": "S041",
+    "object_id": "R025",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2065989449367382,
+        "size_axis_mae_mm": 1.6720282451888362,
+        "world_aabb_envelope_iou": 0.4826843462782909,
+        "assigned_cell_midpoint_center_error_mm": 0.23215246720264238,
+        "assigned_cell_max_center_error_bound_mm": 0.6710816306103776
+      },
+      {
+        "center_error_mm": 0.261996936390191,
+        "size_axis_mae_mm": 2.6493148899052303,
+        "world_aabb_envelope_iou": 0.25745270082276067,
+        "assigned_cell_midpoint_center_error_mm": 0.25034263076617286,
+        "assigned_cell_max_center_error_bound_mm": 0.6288127104793473
+      }
+    ],
+    "cross_view_center_distance_mm": 0.44590487480379826
+  },
+  {
+    "case_key": "S050",
+    "object_id": "R074",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3362898758053965,
+        "size_axis_mae_mm": 1.8040123777974857,
+        "world_aabb_envelope_iou": 0.6451715097583635,
+        "assigned_cell_midpoint_center_error_mm": 0.26711620053201296,
+        "assigned_cell_max_center_error_bound_mm": 0.6884642439680637
+      },
+      {
+        "center_error_mm": 0.25650509452011183,
+        "size_axis_mae_mm": 0.6329858507416652,
+        "world_aabb_envelope_iou": 0.8174396017412003,
+        "assigned_cell_midpoint_center_error_mm": 0.2766993990101715,
+        "assigned_cell_max_center_error_bound_mm": 0.6669186032634762
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5365110693932543
+  },
+  {
+    "case_key": "S050",
+    "object_id": "R074",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3309076810024041,
+        "size_axis_mae_mm": 1.733681753190611,
+        "world_aabb_envelope_iou": 0.6539522094403195,
+        "assigned_cell_midpoint_center_error_mm": 0.26711620053201296,
+        "assigned_cell_max_center_error_bound_mm": 0.6884642439680637
+      },
+      {
+        "center_error_mm": 0.25762293485523347,
+        "size_axis_mae_mm": 0.5901199771074089,
+        "world_aabb_envelope_iou": 0.8274370994521715,
+        "assigned_cell_midpoint_center_error_mm": 0.2766993990101715,
+        "assigned_cell_max_center_error_bound_mm": 0.6669186032634762
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5362601329564717
+  },
+  {
+    "case_key": "S039",
+    "object_id": "R066",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.10849682091526638,
+        "size_axis_mae_mm": 3.396353939627899,
+        "world_aabb_envelope_iou": 0.44817977687577154,
+        "assigned_cell_midpoint_center_error_mm": 0.12791074405299985,
+        "assigned_cell_max_center_error_bound_mm": 0.5626673931138847
+      },
+      {
+        "center_error_mm": 0.20647960914916236,
+        "size_axis_mae_mm": 4.007049200272426,
+        "world_aabb_envelope_iou": 0.3700383374978595,
+        "assigned_cell_midpoint_center_error_mm": 0.18859711469181473,
+        "assigned_cell_max_center_error_bound_mm": 0.5518270957086484
+      }
+    ],
+    "cross_view_center_distance_mm": 0.1498298989382918
+  },
+  {
+    "case_key": "S039",
+    "object_id": "R066",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.11009856776387618,
+        "size_axis_mae_mm": 3.4263834923254564,
+        "world_aabb_envelope_iou": 0.4427519279071795,
+        "assigned_cell_midpoint_center_error_mm": 0.12791074405299985,
+        "assigned_cell_max_center_error_bound_mm": 0.5626673931138847
+      },
+      {
+        "center_error_mm": 0.20368012554921142,
+        "size_axis_mae_mm": 4.025380964169675,
+        "world_aabb_envelope_iou": 0.3661420365260388,
+        "assigned_cell_midpoint_center_error_mm": 0.18859711469181473,
+        "assigned_cell_max_center_error_bound_mm": 0.5518270957086484
+      }
+    ],
+    "cross_view_center_distance_mm": 0.15060252264651858
+  },
+  {
+    "case_key": "S025",
+    "object_id": "R032",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.11616295871577682,
+        "size_axis_mae_mm": 1.469496341418986,
+        "world_aabb_envelope_iou": 0.5600926360716867,
+        "assigned_cell_midpoint_center_error_mm": 0.16709771314313349,
+        "assigned_cell_max_center_error_bound_mm": 0.6052475409065788
+      },
+      {
+        "center_error_mm": 0.19597826466289722,
+        "size_axis_mae_mm": 0.9811052825841209,
+        "world_aabb_envelope_iou": 0.6879978238973518,
+        "assigned_cell_midpoint_center_error_mm": 0.23637949700170213,
+        "assigned_cell_max_center_error_bound_mm": 0.6109046616571895
+      }
+    ],
+    "cross_view_center_distance_mm": 0.14356466243282962
+  },
+  {
+    "case_key": "S025",
+    "object_id": "R032",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.11636614310949464,
+        "size_axis_mae_mm": 1.4783133971020572,
+        "world_aabb_envelope_iou": 0.5604801802406605,
+        "assigned_cell_midpoint_center_error_mm": 0.16709771314313349,
+        "assigned_cell_max_center_error_bound_mm": 0.6052475409065788
+      },
+      {
+        "center_error_mm": 0.19707884129529693,
+        "size_axis_mae_mm": 0.971198356142095,
+        "world_aabb_envelope_iou": 0.6896216597638701,
+        "assigned_cell_midpoint_center_error_mm": 0.23637949700170213,
+        "assigned_cell_max_center_error_bound_mm": 0.6109046616571895
+      }
+    ],
+    "cross_view_center_distance_mm": 0.14320393284037208
+  },
+  {
+    "case_key": "S034",
+    "object_id": "R016",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3360498608189011,
+        "size_axis_mae_mm": 0.3798446599141669,
+        "world_aabb_envelope_iou": 0.882623507155916,
+        "assigned_cell_midpoint_center_error_mm": 0.34897755205296743,
+        "assigned_cell_max_center_error_bound_mm": 0.7715210780070147
+      },
+      {
+        "center_error_mm": 0.25006742096216156,
+        "size_axis_mae_mm": 2.3588442659701188,
+        "world_aabb_envelope_iou": 0.4967502581596557,
+        "assigned_cell_midpoint_center_error_mm": 0.26092696190122455,
+        "assigned_cell_max_center_error_bound_mm": 0.6491783900773966
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5532391883426453
+  },
+  {
+    "case_key": "S034",
+    "object_id": "R016",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.33494195794532977,
+        "size_axis_mae_mm": 0.34645529176373996,
+        "world_aabb_envelope_iou": 0.8790145661136809,
+        "assigned_cell_midpoint_center_error_mm": 0.34897755205296743,
+        "assigned_cell_max_center_error_bound_mm": 0.7715210780070147
+      },
+      {
+        "center_error_mm": 0.25471680012490694,
+        "size_axis_mae_mm": 2.411395005209269,
+        "world_aabb_envelope_iou": 0.4882254362015014,
+        "assigned_cell_midpoint_center_error_mm": 0.26092696190122455,
+        "assigned_cell_max_center_error_bound_mm": 0.6491783900773966
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5531147533256067
+  },
+  {
+    "case_key": "S041",
+    "object_id": "R023",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.4167974792352126,
+        "size_axis_mae_mm": 1.329142751252022,
+        "world_aabb_envelope_iou": 0.6506755538652099,
+        "assigned_cell_midpoint_center_error_mm": 0.3796190656275673,
+        "assigned_cell_max_center_error_bound_mm": 0.8234899326223476
+      },
+      {
+        "center_error_mm": 0.33204440503400057,
+        "size_axis_mae_mm": 1.1536934798459937,
+        "world_aabb_envelope_iou": 0.6936055844910323,
+        "assigned_cell_midpoint_center_error_mm": 0.29743382764857534,
+        "assigned_cell_max_center_error_bound_mm": 0.6891038665792126
+      }
+    ],
+    "cross_view_center_distance_mm": 0.17257804870991264
+  },
+  {
+    "case_key": "S041",
+    "object_id": "R023",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.4139030006332858,
+        "size_axis_mae_mm": 1.2361776924037269,
+        "world_aabb_envelope_iou": 0.6641494528924705,
+        "assigned_cell_midpoint_center_error_mm": 0.3796190656275673,
+        "assigned_cell_max_center_error_bound_mm": 0.8234899326223476
+      },
+      {
+        "center_error_mm": 0.3288523964644272,
+        "size_axis_mae_mm": 1.1091411832659241,
+        "world_aabb_envelope_iou": 0.7016626768938927,
+        "assigned_cell_midpoint_center_error_mm": 0.29743382764857534,
+        "assigned_cell_max_center_error_bound_mm": 0.6891038665792126
+      }
+    ],
+    "cross_view_center_distance_mm": 0.17242127550119352
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R009",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.3557057032013563,
+        "size_axis_mae_mm": 2.7924600299330513,
+        "world_aabb_envelope_iou": 0.3883324863299621,
+        "assigned_cell_midpoint_center_error_mm": 0.3457812888840207,
+        "assigned_cell_max_center_error_bound_mm": 0.7754249904844438
+      },
+      {
+        "center_error_mm": 0.18652835246771307,
+        "size_axis_mae_mm": 3.440315706023741,
+        "world_aabb_envelope_iou": 0.3090752552198681,
+        "assigned_cell_midpoint_center_error_mm": 0.18820831434001262,
+        "assigned_cell_max_center_error_bound_mm": 0.5685744397390126
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5377078039908488
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R009",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.3504315199265496,
+        "size_axis_mae_mm": 2.822644678518556,
+        "world_aabb_envelope_iou": 0.38395315878458613,
+        "assigned_cell_midpoint_center_error_mm": 0.3457812888840207,
+        "assigned_cell_max_center_error_bound_mm": 0.7754249904844438
+      },
+      {
+        "center_error_mm": 0.19062305145303376,
+        "size_axis_mae_mm": 3.4670202505387095,
+        "world_aabb_envelope_iou": 0.30578104512568316,
+        "assigned_cell_midpoint_center_error_mm": 0.18820831434001262,
+        "assigned_cell_max_center_error_bound_mm": 0.5685744397390126
+      }
+    ],
+    "cross_view_center_distance_mm": 0.5371872537195068
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R001",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.1172457472609412,
+        "size_axis_mae_mm": 1.487787896991807,
+        "world_aabb_envelope_iou": 0.6051567381764403,
+        "assigned_cell_midpoint_center_error_mm": 0.08531857226656152,
+        "assigned_cell_max_center_error_bound_mm": 0.5021762889876467
+      },
+      {
+        "center_error_mm": 0.11945646606284872,
+        "size_axis_mae_mm": 1.1419314911115805,
+        "world_aabb_envelope_iou": 0.670906894319924,
+        "assigned_cell_midpoint_center_error_mm": 0.13493314625635547,
+        "assigned_cell_max_center_error_bound_mm": 0.5063261864362907
+      }
+    ],
+    "cross_view_center_distance_mm": 0.19377936496236833
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R001",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.11013836068042936,
+        "size_axis_mae_mm": 1.4831594434036244,
+        "world_aabb_envelope_iou": 0.6067182785185178,
+        "assigned_cell_midpoint_center_error_mm": 0.08531857226656152,
+        "assigned_cell_max_center_error_bound_mm": 0.5021762889876467
+      },
+      {
+        "center_error_mm": 0.12280679483119016,
+        "size_axis_mae_mm": 1.1445057925190247,
+        "world_aabb_envelope_iou": 0.6704898569980328,
+        "assigned_cell_midpoint_center_error_mm": 0.13493314625635547,
+        "assigned_cell_max_center_error_bound_mm": 0.5063261864362907
+      }
+    ],
+    "cross_view_center_distance_mm": 0.19289746411755002
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R017",
+    "cohort": "validation_development",
+    "arm": 0,
+    "views": [
+      {
+        "center_error_mm": 0.24568455958220878,
+        "size_axis_mae_mm": 4.661033407700106,
+        "world_aabb_envelope_iou": 0.29033270036025227,
+        "assigned_cell_midpoint_center_error_mm": 0.2524650537519027,
+        "assigned_cell_max_center_error_bound_mm": 0.6726496425279194
+      },
+      {
+        "center_error_mm": 0.23011578815865702,
+        "size_axis_mae_mm": 3.8939490334199527,
+        "world_aabb_envelope_iou": 0.34341667308016394,
+        "assigned_cell_midpoint_center_error_mm": 0.2392336541464098,
+        "assigned_cell_max_center_error_bound_mm": 0.6087588753518378
+      }
+    ],
+    "cross_view_center_distance_mm": 0.34860246759746594
+  },
+  {
+    "case_key": "S002",
+    "object_id": "R017",
+    "cohort": "validation_development",
+    "arm": 1,
+    "views": [
+      {
+        "center_error_mm": 0.2421098641069653,
+        "size_axis_mae_mm": 4.634734369384122,
+        "world_aabb_envelope_iou": 0.29282201871148544,
+        "assigned_cell_midpoint_center_error_mm": 0.2524650537519027,
+        "assigned_cell_max_center_error_bound_mm": 0.6726496425279194
+      },
+      {
+        "center_error_mm": 0.22992713654989552,
+        "size_axis_mae_mm": 3.8119744479389364,
+        "world_aabb_envelope_iou": 0.35046337823247214,
+        "assigned_cell_midpoint_center_error_mm": 0.2392336541464098,
+        "assigned_cell_max_center_error_bound_mm": 0.6087588753518378
+      }
+    ],
+    "cross_view_center_distance_mm": 0.348503910628837
+  }
+]

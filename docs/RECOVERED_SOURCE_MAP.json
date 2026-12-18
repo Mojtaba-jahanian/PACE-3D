@@ -1,0 +1,140 @@
+[
+  {
+    "file": "evidence_metrics/stage50/arm0_trace.jsonl",
+    "source": "evidence/stage50/arm0_trace.jsonl",
+    "source_sha256": "104902eb3ab8d1c9c368f28c85fca596b70be4b2d5396701496a03f01dfb5485",
+    "transformation": "case/object keys replaced"
+  },
+  {
+    "file": "evidence_metrics/stage50/arm1_trace.jsonl",
+    "source": "evidence/stage50/arm1_trace.jsonl",
+    "source_sha256": "0c2d56390e040295dea243dd73edb5aaee284e5a8b84b1fec1482b7eadb0ff88",
+    "transformation": "case/object keys replaced"
+  },
+  {
+    "file": "evidence_metrics/stage50/pass_summaries.json",
+    "source": "evidence/stage50/AUDIT_AND_SUMMARY.json",
+    "source_sha256": "89d306476a1028ec56d51afbfaeb0e93dfd0d5daa3a0eadd0e6978fcf57ac718",
+    "transformation": "selected scalar summaries"
+  },
+  {
+    "file": "evidence_metrics/stage52/object_metrics.json",
+    "source": "evidence/stage52/OBJECT_METRICS.json",
+    "source_sha256": "1154b875a1e69ce71069f73cd3b6b7312e7b2869e1211f0baf02be23a650baa4",
+    "transformation": "scalar allowlist; case/object keys replaced; coordinates and size vectors omitted"
+  },
+  {
+    "file": "evidence_metrics/stage52/expected_summaries.json",
+    "source": "evidence/stage52/RESULTS.json",
+    "source_sha256": "a5587dc4f33389a0cb2941bce76433a7cd791b9ba6d175669e8665e48a183d75",
+    "transformation": "aggregate only"
+  },
+  {
+    "file": "evidence_metrics/stage54/object_metrics.json",
+    "source": "evidence/stage54/CANDIDATE_READOUT.json",
+    "source_sha256": "75eee8ac02465068a09e4f2ef0268e8932bed826253d28cf7a453724360734a5",
+    "transformation": "scalar metrics only; keys replaced; logits, indices and candidate coordinates omitted"
+  },
+  {
+    "file": "evidence_metrics/stage54/expected_summaries.json",
+    "source": "evidence/stage54/RESULTS.json",
+    "source_sha256": "a81ebdb150ca427ec7f00e416c57395da80bf7f33c6b8aa44cfe9794603117bb",
+    "transformation": "aggregate only"
+  },
+  {
+    "file": "evidence_metrics/local05/CASE_BALANCED.csv",
+    "source": "evidence/local05/CASE_BALANCED.csv",
+    "source_sha256": "a45bf330d521aad94173590de9ea5dddb03fa86c26ed4c60309a29722671ce0e",
+    "transformation": "scalar CSV; grouping keys replaced"
+  },
+  {
+    "file": "evidence_metrics/step08/SCAN_LEVEL.csv",
+    "source": "evidence/step08/SCAN_LEVEL.csv",
+    "source_sha256": "a35a156909e78c2024a8188e759d4e09cdd2ab8839529f4d1828496ac994e3d5",
+    "transformation": "scalar CSV; grouping keys replaced"
+  },
+  {
+    "file": "evidence_metrics/step08/MACRO.csv",
+    "source": "evidence/step08/MACRO.csv",
+    "source_sha256": "c31baa134f64ac66b0fced46c1901a680ad9f373a15ff18e4820dde5e3dcc8ae",
+    "transformation": "scalar CSV reserialized"
+  },
+  {
+    "file": "evidence_metrics/step08/CONTRASTS.csv",
+    "source": "evidence/step08/CONTRASTS.csv",
+    "source_sha256": "1432d11839a6b56b9a61c7830779b99f2365e0a2f3902d9842b9d52ae7b17faa",
+    "transformation": "scalar CSV reserialized"
+  },
+  {
+    "file": "evidence_metrics/R46_A/outputs/R46_A_case_level_top1.csv",
+    "source": "evidence/R46_A/outputs/R46_A_case_level_top1.csv",
+    "source_sha256": "7d86fad7916d09b7faf0f9c42e7edd1887e083d0dece5a05a73d96f72fa5c8de",
+    "transformation": "scalar CSV; grouping keys replaced"
+  },
+  {
+    "file": "evidence_metrics/R46_B/outputs/R46_B_case_discordance.csv",
+    "source": "evidence/R46_B/outputs/R46_B_case_discordance.csv",
+    "source_sha256": "94f011d1cc1356fe8e7cecea01a6a4ae05394416a8049460325ad2c3973b6f43",
+    "transformation": "scalar CSV; grouping keys replaced"
+  },
+  {
+    "file": "evidence_metrics/R46_C/outputs/R46_C_domain_capacity.csv",
+    "source": "evidence/R46_C/outputs/R46_C_domain_capacity.csv",
+    "source_sha256": "8b26bacd65572954f3f1d2fb4f01d7a49f841f81f7283354d68ad21eaa83cf09",
+    "transformation": "scalar CSV; grouping keys replaced"
+  },
+  {
+    "file": "evidence_metrics/R46_C/outputs/R46_C_scan_failure.csv",
+    "source": "evidence/R46_C/outputs/R46_C_scan_failure.csv",
+    "source_sha256": "2bedf7481b0deb14550459a2c8480329cc802786678d682a9af9d9e7e360a3cf",
+    "transformation": "scalar CSV; grouping keys replaced"
+  },
+  {
+    "file": "evidence_metrics/R46_C/outputs/R46_C_macro_failure.csv",
+    "source": "evidence/R46_C/outputs/R46_C_macro_failure.csv",
+    "source_sha256": "6cb8539da6e9c701af163a1f9d25adcc1404dbf2fdaeac8893a5e742a35f4070",
+    "transformation": "scalar CSV reserialized; pilot group label replaced with Pilot (v1.0.0); numeric values unchanged"
+  },
+  {
+    "file": "archived_modules/baseline_model.py",
+    "source": "evidence/implementation/baseline_model.py",
+    "source_sha256": "63eae8fc648877db159c0b561f87f401c7599210077974328d7ed1c224d33267",
+    "transformation": "byte-identical"
+  },
+  {
+    "file": "archived_modules/physical_crop.py",
+    "source": "evidence/implementation/physical_crop.py",
+    "source_sha256": "0e16f709e4830178682b6de6429421ef0b9b7bb7cfb7166e3992eb58b06e83f2",
+    "transformation": "byte-identical"
+  },
+  {
+    "file": "archived_modules/physical_sampler.py",
+    "source": "evidence/implementation/physical_sampler.py",
+    "source_sha256": "b7d59208e4a570bfb92fe61bc446d3fa8b0ef5475b1a0ae6b1cb6fa0dfcc27c7",
+    "transformation": "byte-identical"
+  },
+  {
+    "file": "archived_modules/center_adapter.py",
+    "source": "evidence/server_tools/PACE_STAGE54_NONORACLE/center_adapter.py",
+    "source_sha256": "46d4218235c9ea4ec776438118799a4fe818ddb86c9bb6468f091c6f918c3ccc",
+    "transformation": "byte-identical"
+  },
+  {
+    "file": "archived_modules/ranking.py",
+    "source": "evidence/server_tools/PACE_STAGE54_NONORACLE/ranking.py",
+    "source_sha256": "1f5391e305ec11a49b365ae9132c49fc356d25cd8704604d64f6733b37947285",
+    "transformation": "byte-identical"
+  },
+  {
+    "file": "archived_modules/readout_metrics.py",
+    "source": "evidence/server_tools/PACE_STAGE54_NONORACLE/readout_metrics.py",
+    "source_sha256": "815ca23cc9424af492abaa70027f2f7d8e807178c127db2d6ebea18cc5dec96a",
+    "transformation": "byte-identical"
+  },
+  {
+    "file": "archived_modules/controls.py",
+    "source": "evidence/local05/controls.py",
+    "source_sha256": "84c389d60dd582ab36db77faa192f980dd005b6782b92a02a837705de26fe6bd",
+    "transformation": "byte-identical"
+  }
+]

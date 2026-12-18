@@ -1,0 +1,5 @@
+budget,image_distance_mm,random_distance_mm,image_hits,random_mean_hits
+32,18.711,24.140,0,0.00
+128,14.943,16.379,0,0.00
+512,9.927,9.899,0,0.10
+2048,5.870,6.701,0,0.55

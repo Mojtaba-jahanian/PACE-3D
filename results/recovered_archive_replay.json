@@ -1,0 +1,59 @@
+{
+  "scope": "original archived numerical replay executed on recovered private evidence, not raw-image inference or training",
+  "stage50_updates_per_arm": 184,
+  "stage52_aggregate_replay": "PASS",
+  "step05_records": 85,
+  "step06_records": 185,
+  "step07_records": 1665,
+  "max_replay_absolute_discrepancy": 7.105427357601002e-15,
+  "local05": {
+    "n_scans": 10,
+    "n_rois": 14,
+    "n_roi_view_method_records": 140,
+    "n_historical_dev_records": 84,
+    "max_local_mm": 0.0,
+    "max_historical_mm": 0.0,
+    "max_case_csv_mm": 1.7763568394002505e-15,
+    "quadrants": {
+      "unpaired": {
+        "Both lower": 5,
+        "Top-1 higher; set lower": 3,
+        "Top-1 lower; set higher": 0,
+        "Both higher": 2,
+        "Numerical tie": 0
+      },
+      "paired": {
+        "Both lower": 4,
+        "Top-1 higher; set lower": 4,
+        "Top-1 lower; set higher": 0,
+        "Both higher": 2,
+        "Numerical tie": 0
+      }
+    }
+  },
+  "failure_decomposition": {
+    "n_replay": 1935,
+    "max_abs_mm": 7.105427357601002e-15,
+    "step08_scan_summary_max_abs": 7.105427357601002e-15,
+    "n_reference": 14,
+    "n_scan": 10,
+    "n_primary_scan": 9,
+    "n_primary_reference": 10,
+    "n_status_rows": 7728
+  },
+  "gates": [
+    "STOP_CURRENT_RANKING",
+    "STOP_BASELINE_RESCUE"
+  ],
+  "patient_independence_verified": false,
+  "original_checkpoints_present": false,
+  "new_inference": false,
+  "new_training": false,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

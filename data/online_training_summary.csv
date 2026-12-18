@@ -1,0 +1,5 @@
+pass,unpaired_supervised_sum,paired_supervised_sum,delta_supervised_sum,unpaired_pair_discrepancy_mm2,paired_pair_discrepancy_mm2,delta_pair_discrepancy_mm2
+1,1.509429,1.509724,+0.000295,0.117338,0.117319,-0.000019
+2,0.271645,0.271527,-0.000118,0.103676,0.103630,-0.000047
+3,0.195212,0.195787,+0.000575,0.102909,0.102895,-0.000015
+4,0.180536,0.180598,+0.000063,0.118108,0.118186,+0.000078

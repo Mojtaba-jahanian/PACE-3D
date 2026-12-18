@@ -1,0 +1,6 @@
+method,top1_mm,best5_mm,best10_mm,best32_mm
+Crop center,4.0346,--,--,--
+Geometry grid,4.0346,4.0346,4.0346,4.0252
+Untrained (seed 2801),16.1225,14.7897,14.5284,13.6695
+Unpaired,4.5769,3.9275,3.6881,3.2492
+Paired,4.5816,3.9303,3.7248,3.2512

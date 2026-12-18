@@ -1,0 +1,9 @@
+method,ranking,mean_distance_mm,hits_at_4mm_of_4
+B02,Random,6.701,0.55
+B03,Image,5.870,0
+B04,Restricted random,4.720,1.35
+B05,Restricted image,5.870,0
+B06,Proximity only,12.943,1
+B07,Full spatial diversity,6.990,0
+B08,Restricted spatial diversity,3.433,2
+M01,Proxy evidence,5.881,1

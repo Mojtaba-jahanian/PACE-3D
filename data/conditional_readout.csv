@@ -1,0 +1,7 @@
+cohort,arm,center_error_mm,size_mae_mm,envelope_iou,agreement_mm
+optimization_resubstitution,Assigned-cell midpoint,0.23676,---,---,---
+optimization_resubstitution,lambda=0,0.23989,2.42037,0.49997,0.31716
+optimization_resubstitution,lambda=0.1,0.23957,2.41632,0.50034,0.31722
+development_validation,Assigned-cell midpoint,0.22170,---,---,---
+development_validation,lambda=0,0.22224,2.28642,0.50740,0.30728
+development_validation,lambda=0.1,0.22154,2.28627,0.50695,0.30718
