@@ -6,6 +6,8 @@ authors:
   - family-names: "Jahanian"
     given-names: "Mojtaba"
 version: "1.0.0"
+doi: "10.5281/zenodo.25373083"
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/Mojtaba-jahanian/PACE-3D"
 abstract: "Computational resources and numerical evidence for a methodological investigation of physical-space consistency, reference-conditioned localization, and finite-budget proposal allocation in 3D dental CBCT."

@@ -1,6 +1,8 @@
 # PACE-3D — Numerical evidence and reproducibility resources
 
-Version **1.0.0** for *Geometry Before Learning: Disentangling Reference-Conditioned Localization and Search-Space Allocation in 3D Dental CBCT*. This is not a clinically validated detector or a full reproduction of the historical training/inference pipeline.
+Version **1.0.0** accompanies the manuscript *Reference information and search constraints shape measured performance in localizing missing tooth sites on cone-beam computed tomography scans*. This is not a clinically validated detector or a full reproduction of the historical training/inference pipeline.
+
+**Archived software release:** [v1.0.0](https://github.com/Mojtaba-jahanian/PACE-3D/releases/tag/v1.0.0), [version-specific DOI](https://doi.org/10.5281/zenodo.25373083). The archive retains the documentation as deposited on 18 December 2026; the main branch documentation has been synchronized with the current manuscript title and registered DOI. Code and numerical evidence are unchanged.
 
 ## Contents and provenance
 
@@ -27,4 +29,4 @@ Public source dataset: https://doi.org/10.1038/s41597-026-07156-9 and https://do
 
 ## Citation and release
 
-Creator of this software and numerical evidence package: Mojtaba Jahanian. Code and its associated documentation are distributed under the MIT License. Numerical evidence is separately attributed and governed by the terms in [DATA_LICENSE.md](DATA_LICENSE.md). The source dataset remains under its original license. No repository DOI has yet been assigned; cite the version-specific Zenodo DOI when available. The private coordinate-level archive is not part of this release. The 4 mm radius is an engineering threshold. Partial annotation, overlapping development cohorts, unverified patient independence and a single training initialization limit inference.
+Creator of this software and numerical evidence package: Mojtaba Jahanian. Code and its associated documentation are distributed under the MIT License. Numerical evidence is separately attributed and governed by the terms in [DATA_LICENSE.md](DATA_LICENSE.md). The source dataset remains under its original license. Cite the archived v1.0.0 release using the version-specific Zenodo DOI: https://doi.org/10.5281/zenodo.25373083. The concept DOI for all versions is https://doi.org/10.5281/zenodo.25373082. The software citation is Jahanian, M. (2026). *PACE-3D: Numerical Evidence and Reproducibility Resources for 3D Dental CBCT Localization* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25373083. The private coordinate-level archive is not part of this release. The 4 mm radius is an engineering threshold. Partial annotation, overlapping development cohorts, unverified patient independence and a single training initialization limit inference.
